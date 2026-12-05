@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T21:58:10+09:00",
+  "collectedAt": "2026-12-05T15:01:47+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,72 +14,72 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 884
+          "totalCount": 885
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 84,
-          "totalCount": 884
+          "got": 85,
+          "totalCount": 885
         }
       ],
-      "count": 884,
-      "totalCount": 884
+      "count": 885,
+      "totalCount": 885
     }
   ],
   "counts": {
     "seoul": 190,
-    "busan": 69,
+    "busan": 70,
     "daegu": 18,
     "incheon": 26,
     "gwangju": 18,
@@ -445,7 +445,7 @@
         "mapx": "127.0630730098",
         "mapy": "37.5088619974",
         "mlevel": "6",
-        "modifiedtime": "20261203104155",
+        "modifiedtime": "20261204141628",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-552-1281",
@@ -1251,7 +1251,7 @@
         "mapx": "127.0669780179",
         "mapy": "37.5805935238",
         "mlevel": "",
-        "modifiedtime": "20261013172928",
+        "modifiedtime": "20261204163524",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2127-4231",
@@ -1793,7 +1793,7 @@
       },
       {
         "addr1": "서울특별시 중구 을지로 281 (을지로7가)",
-        "addr2": "",
+        "addr2": "동대문디자인플라자",
         "zipcode": "04566",
         "cat1": "",
         "cat2": "",
@@ -1801,19 +1801,19 @@
         "contentid": "2640874",
         "contenttypeid": "15",
         "createdtime": "20191218000644",
-        "eventstartdate": "20260903",
-        "eventenddate": "20260913",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/71/4124771_image3_1.jpg",
+        "eventstartdate": "20261217",
+        "eventenddate": "20261231",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image2_1.png",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/16/4185716_image3_1.png",
         "cpyrhtDivCd": "Type3",
-        "mapx": "127.0095547691",
-        "mapy": "37.5660539726",
+        "mapx": "127.0108903555",
+        "mapy": "37.5680445877",
         "mlevel": "6",
-        "modifiedtime": "20261014161346",
+        "modifiedtime": "20261204141042",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2153-0000",
-        "title": "서울라이트 DDP 가을",
+        "title": "서울라이트 DDP 겨울",
         "lDongRegnCd": "11",
         "lDongSignguCd": "140",
         "lclsSystm1": "EV",
@@ -4506,7 +4506,7 @@
         "mapx": "127.0307403110",
         "mapy": "37.5007217702",
         "mlevel": "6",
-        "modifiedtime": "20261126132127",
+        "modifiedtime": "20261204113757",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-559-3887",
@@ -7433,6 +7433,37 @@
         "lclsSystm2": "EV01",
         "lclsSystm3": "EV010200",
         "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "부산광역시 동래구 온천천로 151 (명륜동)",
+        "addr2": "온천천(동래역 하부~수안초등학교 앞)",
+        "zipcode": "47736",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "3434800",
+        "contenttypeid": "15",
+        "createdtime": "20241203175228",
+        "eventstartdate": "20261218",
+        "eventenddate": "20270210",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/92/4185492_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "129.0790169004",
+        "mapy": "35.2059399036",
+        "mlevel": "6",
+        "modifiedtime": "20261204105459",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "051-550-6642",
+        "title": "온천천 빛축제",
+        "lDongRegnCd": "26",
+        "lDongSignguCd": "260",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
+        "progresstype": "",
         "festivaltype": ""
       },
       {
@@ -13179,13 +13210,13 @@
         "createdtime": "20250425142342",
         "eventstartdate": "20260314",
         "eventenddate": "20261226",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image3_1.jpg",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "126.6946859929",
         "mapy": "37.7832839326",
         "mlevel": "6",
-        "modifiedtime": "20261117173306",
+        "modifiedtime": "20261204100838",
         "areacode": "",
         "sigungucode": "",
         "tel": "031-870-9110",
