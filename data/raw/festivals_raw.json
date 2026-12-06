@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T15:01:47+09:00",
+  "collectedAt": "2026-12-06T14:50:59+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
