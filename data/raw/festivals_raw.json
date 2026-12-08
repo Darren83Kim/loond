@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T15:16:13+09:00",
+  "collectedAt": "2026-12-08T18:51:27+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 85,
-          "totalCount": 885
+          "got": 83,
+          "totalCount": 883
         }
       ],
-      "count": 885,
-      "totalCount": 885
+      "count": 883,
+      "totalCount": 883
     }
   ],
   "counts": {
@@ -113,7 +113,7 @@
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 338,
+  "dropped": 336,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -1141,6 +1141,37 @@
         "festivaltype": ""
       },
       {
+        "addr1": "서울특별시 도봉구 해등로32가길 16 (방학동)",
+        "addr2": "",
+        "zipcode": "01360",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "2601242",
+        "contenttypeid": "15",
+        "createdtime": "20190509222339",
+        "eventstartdate": "20260930",
+        "eventenddate": "20261012",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/25/3550325_image2_1.JPG",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/25/3550325_image3_1.JPG",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "127.0222645550",
+        "mapy": "37.6602913339",
+        "mlevel": "6",
+        "modifiedtime": "20261207130433",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "02-905-4026",
+        "title": "도봉한글잔치",
+        "lDongRegnCd": "11",
+        "lDongSignguCd": "320",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010400",
+        "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
         "addr1": "서울특별시 동작구 노들로 688 (노량진동)",
         "addr2": "노량진 수산시장 축구장 일대",
         "zipcode": "06900",
@@ -1823,7 +1854,7 @@
         "festivaltype": ""
       },
       {
-        "addr1": "서울특별시 종로구 세종대로 지하172 (세종로)",
+        "addr1": "서울특별시 종로구 세종로 1-68",
         "addr2": "광화문광장 일대",
         "zipcode": "03154",
         "cat1": "",
@@ -1834,13 +1865,13 @@
         "createdtime": "20231221174922",
         "eventstartdate": "20261211",
         "eventenddate": "20270110",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/13/4184213_image3_1.jpg",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image2_1.png",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image3_1.png",
         "cpyrhtDivCd": "Type3",
-        "mapx": "126.9767879926",
-        "mapy": "37.5716228233",
+        "mapx": "126.9769020000",
+        "mapy": "37.5724321000",
         "mlevel": "6",
-        "modifiedtime": "20261202155541",
+        "modifiedtime": "20261207091355",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2133-1936",
@@ -1881,37 +1912,6 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV01",
         "lclsSystm3": "EV010400",
-        "progresstype": "선택안함",
-        "festivaltype": ""
-      },
-      {
-        "addr1": "서울특별시 중구 태평로1가",
-        "addr2": "1 청계천(청계광장 ~ 삼일교)",
-        "zipcode": "04520",
-        "cat1": "",
-        "cat2": "",
-        "cat3": "",
-        "contentid": "1095732",
-        "contenttypeid": "15",
-        "createdtime": "20100917185413",
-        "eventstartdate": "20261211",
-        "eventenddate": "20270131",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image3_1.jpg",
-        "cpyrhtDivCd": "Type3",
-        "mapx": "126.9776330000",
-        "mapy": "37.5692040000",
-        "mlevel": "6",
-        "modifiedtime": "20261112110014",
-        "areacode": "",
-        "sigungucode": "",
-        "tel": "02-3788-8168",
-        "title": "서울빛초롱축제",
-        "lDongRegnCd": "11",
-        "lDongSignguCd": "140",
-        "lclsSystm1": "EV",
-        "lclsSystm2": "EV01",
-        "lclsSystm3": "EV010200",
         "progresstype": "선택안함",
         "festivaltype": ""
       },
@@ -5126,7 +5126,7 @@
         "mapx": "127.0108903555",
         "mapy": "37.5680445877",
         "mlevel": "6",
-        "modifiedtime": "20261007162243",
+        "modifiedtime": "20261207100843",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-3141-7977",
@@ -5281,7 +5281,7 @@
         "mapx": "127.0719120293",
         "mapy": "37.4956786590",
         "mlevel": "",
-        "modifiedtime": "20261203184636",
+        "modifiedtime": "20261207091409",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2231-3694",
@@ -5746,10 +5746,10 @@
         "mapx": "126.9777402465",
         "mapy": "37.5247022358",
         "mlevel": "6",
-        "modifiedtime": "20260918164601",
+        "modifiedtime": "20261207104449",
         "areacode": "",
         "sigungucode": "",
-        "tel": "02-522-882",
+        "tel": "02-522-8822",
         "title": "2026 한복문화주간",
         "lDongRegnCd": "11",
         "lDongSignguCd": "170",
@@ -6025,7 +6025,7 @@
         "mapx": "127.0095547691",
         "mapy": "37.5660539726",
         "mlevel": "6",
-        "modifiedtime": "20260804095512",
+        "modifiedtime": "20261207095835",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
@@ -7484,7 +7484,7 @@
         "mapx": "129.1360182683",
         "mapy": "35.1690637155",
         "mlevel": "6",
-        "modifiedtime": "20260709093016",
+        "modifiedtime": "20261207170542",
         "areacode": "",
         "sigungucode": "",
         "tel": "070-8287-2270",
@@ -8943,7 +8943,7 @@
         "mapx": "128.7784271308",
         "mapy": "36.1280793877",
         "mlevel": "",
-        "modifiedtime": "20260909155329",
+        "modifiedtime": "20261207152032",
         "areacode": "",
         "sigungucode": "",
         "tel": "053-757-5137",
@@ -9712,19 +9712,19 @@
         "contentid": "3315407",
         "contenttypeid": "15",
         "createdtime": "20240618182121",
-        "eventstartdate": "20261121",
-        "eventenddate": "20261122",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/10/4151210_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/10/4151210_image3_1.jpg",
+        "eventstartdate": "20261219",
+        "eventenddate": "20261220",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "126.6146527143",
         "mapy": "37.4760834131",
         "mlevel": "6",
-        "modifiedtime": "20261112113745",
+        "modifiedtime": "20261207175324",
         "areacode": "",
         "sigungucode": "",
         "tel": "010-9265-3796",
-        "title": "2026 제4차 제물포웨이브마켓",
+        "title": "2026 제5차 제물포웨이브마켓",
         "lDongRegnCd": "28",
         "lDongSignguCd": "125",
         "lclsSystm1": "EV",
@@ -14720,7 +14720,7 @@
         "mapx": "126.8880743426",
         "mapy": "36.2721854896",
         "mlevel": "6",
-        "modifiedtime": "20260611111527",
+        "modifiedtime": "20261207130127",
         "areacode": "",
         "sigungucode": "",
         "tel": "- 부여 041-830-6865-  세종·공주 044-850-0531- 전주·고창 063-281-1613- 칠곡·구미 0507-1409-6809- 울산·부산 052-289-1881- 제주·서귀포 0507-1333-2123",
@@ -16284,7 +16284,7 @@
         "mapx": "128.2954572699",
         "mapy": "34.7561870967",
         "mlevel": "",
-        "modifiedtime": "20261117175904",
+        "modifiedtime": "20261207163116",
         "areacode": "",
         "sigungucode": "",
         "tel": "051-790-9433",
