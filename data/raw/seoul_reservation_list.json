@@ -1,16 +1,16 @@
 {
-  "collectedAt": "2026-12-08T19:01:08+09:00",
+  "collectedAt": "2026-12-09T18:49:12+09:00",
   "mode": "key",
   "totals": {
-    "education": 206,
-    "culture": 520,
-    "sport": 698,
-    "institution": 587
+    "education": 198,
+    "culture": 522,
+    "sport": 716,
+    "institution": 584
   },
   "open": {
-    "education": 82,
-    "culture": 320,
-    "sport": 4,
+    "education": 79,
+    "culture": 315,
+    "sport": 5,
     "institution": 63
   },
   "items": [
@@ -117,6 +117,23 @@
       "phone": "02-2152- 5836, 5853, 5837"
     },
     {
+      "svcId": "S261208133827350573",
+      "title": "[한성백제박물관] 특별전 연계 청소년 자율체험 활동지 <펼쳐라! 삼국의 기록>",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "역사",
+      "place": "한성백제박물관",
+      "area": "송파구",
+      "target": "청소년(학급 및 동아리 등 청소년 단체, 개인은 별도 예약 없이 안내데스크에서 활동지 수령 후 개별 참가)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208133827350573",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796705459718D199NJ7C4JN0JDH23OQXO6MZU",
+      "applicationStart": "2026-12-04",
+      "applicationEnd": "2027-02-21",
+      "service": "education",
+      "phone": "02-2152-5839, 02-2152-5832"
+    },
+    {
       "svcId": "S260223124613897595",
       "title": "강서구 가양3동주민센터 2층 강의실",
       "status": "접수중",
@@ -146,7 +163,7 @@
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607144250707220",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717739761181BC7P6ULR2ZSUU3849W9623RZI",
       "applicationStart": "2024-06-07",
-      "applicationEnd": "2026-12-31",
+      "applicationEnd": "2027-12-31",
       "service": "education",
       "phone": "02-2147-2110"
     },
@@ -163,7 +180,7 @@
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607145943269835",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717740460082DQZ2I7HIZ8LIOIUSZU1VP0RO7",
       "applicationStart": "2024-06-07",
-      "applicationEnd": "2026-12-31",
+      "applicationEnd": "2027-12-31",
       "service": "education",
       "phone": "02-2147-2110"
     },
@@ -180,7 +197,7 @@
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240607152152531185",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1717742238665RFKPCSL37HD2PGISFH7R9QTBT",
       "applicationStart": "2024-06-07",
-      "applicationEnd": "2026-12-31",
+      "applicationEnd": "2027-12-31",
       "service": "education",
       "phone": "02-2147-2110"
     },
@@ -236,21 +253,21 @@
       "phone": "02-970-4581"
     },
     {
-      "svcId": "S261109150022261315",
-      "title": "[학술세미나] 한의학 전통문화의 AI디지털 대전환",
+      "svcId": "S261105153845444326",
+      "title": "과학교양 진로북토크: 과학 공학과 애니메이션을 연결하다",
       "status": "접수중",
       "maxClass": "교육강좌",
       "minClass": "자연/과학",
-      "place": "동대문구청 서울한방진흥센터",
-      "area": "동대문구",
-      "target": "제한없음(누구나)",
+      "place": "서울시립과학관",
+      "area": "노원구",
+      "target": "제한없음(이공계 진학을 꿈꾸는 청소년 및 과학을 좋아하는 누구나)",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261109150022261315",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794204017924XL1VTGBJDCZQ2SCDW148F8FSI",
-      "applicationStart": "2026-11-10",
-      "applicationEnd": "2026-12-09",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261105153845444326",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794026002773MT8E8IPBL5CRKPPAU443WGTVF",
+      "applicationStart": "2026-11-08",
+      "applicationEnd": "2026-12-19",
       "service": "education",
-      "phone": ""
+      "phone": "02-970-4581"
     },
     {
       "svcId": "S261117161357239439",
@@ -287,23 +304,6 @@
       "phone": "02-3780-0849"
     },
     {
-      "svcId": "S260520152312300689",
-      "title": "[현장/단체/유아]우수수 친구들의 마술쇼!",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "자연/과학",
-      "place": "서울하수도과학관",
-      "area": "성동구",
-      "target": "성인(만 18세 이상 ), 어린이(초등학생), 유아(만3세~만6세)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520152312300689",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1779261899908JJE96GBCQ9839LDBJFSWBRJ75",
-      "applicationStart": "2026-05-27",
-      "applicationEnd": "2026-12-08",
-      "service": "education",
-      "phone": "02-2211-2551"
-    },
-    {
       "svcId": "S260304142450129100",
       "title": "(토)전시로 이어지는 수학공방",
       "status": "접수중",
@@ -317,23 +317,6 @@
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1774334990509ZQP0UWL4B0047M4CE1VTY4XYB",
       "applicationStart": "2026-03-04",
       "applicationEnd": "2026-12-17",
-      "service": "education",
-      "phone": "02-2116-2182"
-    },
-    {
-      "svcId": "S261204162936277102",
-      "title": "[12/10(목) 11:00] 어른들을 위한 수학공방",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "자연/과학",
-      "place": "노원수학문화관",
-      "area": "노원구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204162936277102",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17963698729985DI54CP50ASGPPIKSER7OGD44",
-      "applicationStart": "2026-12-04",
-      "applicationEnd": "2026-12-08",
       "service": "education",
       "phone": "02-2116-2182"
     },
@@ -368,40 +351,6 @@
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794709546848J24QN0NGX5TJZHXJP4V2GK019",
       "applicationStart": "2026-11-20",
       "applicationEnd": "2026-12-19",
-      "service": "education",
-      "phone": "02-3431-9784"
-    },
-    {
-      "svcId": "S261202102740078165",
-      "title": "서비스안정화검증",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "기타",
-      "place": "서울청년센터 마포",
-      "area": "마포구",
-      "target": "청년",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202102740078165",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796174973479BBYJEJ0II6WYEYLOHYAL7YZCT",
-      "applicationStart": "2026-12-01",
-      "applicationEnd": "2026-12-09",
-      "service": "education",
-      "phone": ""
-    },
-    {
-      "svcId": "S261115135907827476",
-      "title": "문화실험공간 호수 [월간 호수랩 12월] 며리 작가와 겨울, 수채로 담아내기",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "미술제작",
-      "place": "문화실험공간 호수",
-      "area": "송파구",
-      "target": "제한없음(중학생 이상 누구나)",
-      "pay": "유료(요금안내문의)",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261115135907827476",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794721065482DC2IAQLCZ41JV9IEOEZL8YHA5",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-29",
       "service": "education",
       "phone": "02-3431-9784"
     },
@@ -457,21 +406,21 @@
       "phone": "02-3431-9784"
     },
     {
-      "svcId": "S261202114339016280",
-      "title": "[서울청년센터 마포] 만들기는 핑계고 : 취창업 티톡 프로그램 참여자 모집",
+      "svcId": "S261123092429076331",
+      "title": "(매헌시민의숲)(토,오전)사계절 숲 속 놀이터/12월",
       "status": "접수중",
       "maxClass": "교육강좌",
-      "minClass": "청년정보",
-      "place": "서울청년센터 마포",
-      "area": "마포구",
-      "target": "청년(19세~39세)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202114339016280",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17961795565935EGPXEYIB3P1RUU3OSILMB4SH",
-      "applicationStart": "2026-12-02",
-      "applicationEnd": "2026-12-10",
+      "minClass": "자연/과학",
+      "place": "매헌시민의숲 관리사무소 앞",
+      "area": "서초구",
+      "target": "가족(6세이상 어린이와 보호자)",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123092429076331",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795752746363GIAEG7ULD5VGO9LYSXVEVJ4TO",
+      "applicationStart": "2026-11-25",
+      "applicationEnd": "2026-12-11",
       "service": "education",
-      "phone": ""
+      "phone": "02-460-2910"
     },
     {
       "svcId": "S261123130846634529",
@@ -489,6 +438,40 @@
       "applicationEnd": "2026-12-17",
       "service": "education",
       "phone": "02-460-2910"
+    },
+    {
+      "svcId": "S261202102740078165",
+      "title": "서비스안정화검증",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "기타",
+      "place": "서울청년센터 마포",
+      "area": "마포구",
+      "target": "청년",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202102740078165",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796174973479BBYJEJ0II6WYEYLOHYAL7YZCT",
+      "applicationStart": "2026-12-01",
+      "applicationEnd": "2026-12-09",
+      "service": "education",
+      "phone": ""
+    },
+    {
+      "svcId": "S261202114339016280",
+      "title": "[서울청년센터 마포] 만들기는 핑계고 : 취창업 티톡 프로그램 참여자 모집",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "청년정보",
+      "place": "서울청년센터 마포",
+      "area": "마포구",
+      "target": "청년(19세~39세)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261202114339016280",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17961795565935EGPXEYIB3P1RUU3OSILMB4SH",
+      "applicationStart": "2026-12-02",
+      "applicationEnd": "2026-12-10",
+      "service": "education",
+      "phone": ""
     },
     {
       "svcId": "S261124162329934640",
@@ -661,23 +644,6 @@
       "phone": "02-450-9338"
     },
     {
-      "svcId": "S261130103557661809",
-      "title": "[서울청년센터노원] 12월 어서와 청동이 <우리 지금 만나 일(1)단 만나 -크리스마스 베이킹 편> 참여자 모집",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "청년정보",
-      "place": "서울청년센터 노원",
-      "area": "노원구",
-      "target": "청년",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130103557661809",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17960032317547DGEAYEOBFUVCDCWELVPZHMDC",
-      "applicationStart": "2026-11-30",
-      "applicationEnd": "2026-12-08",
-      "service": "education",
-      "phone": ""
-    },
-    {
       "svcId": "S261130132830877566",
       "title": "[서울청년센터노원] 12월 청동이 같이서기 튜토리얼 주거편 - 청동이의 취향 가득 살림 공방! 타일 트레이&amp;냄비받침 만들기 참여자 모집",
       "status": "접수중",
@@ -829,23 +795,6 @@
       "applicationEnd": "2027-04-30",
       "service": "education",
       "phone": "02-303-8858"
-    },
-    {
-      "svcId": "S261107164740322241",
-      "title": "[평일/성인] 겨울밤, 뱅쇼 한 잔과 나누는 장면들: 영화로 보는 AI와 로봇",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "자연/과학",
-      "place": "서울로봇인공지능과학관",
-      "area": "도봉구",
-      "target": "성인(성인 누구나)",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261107164740322241",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794038101405HVADW5WQEXGSUPR1RVH4IASK4",
-      "applicationStart": "2026-11-10",
-      "applicationEnd": "2026-12-08",
-      "service": "education",
-      "phone": "02-920-4320"
     },
     {
       "svcId": "S261128155611574187",
@@ -1052,6 +1001,40 @@
       "phone": "02-428-6551, 02-428-6552"
     },
     {
+      "svcId": "S261207085120593860",
+      "title": "[서울청년센터성북] 12월 티톡 나의 겨울에 꽃이 피는 날",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "청년정보",
+      "place": "서울청년센터 성북",
+      "area": "성북구",
+      "target": "청년",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796617276989RRDM5ZYFP6UU5PZL1WSFY234J",
+      "applicationStart": "2026-12-07",
+      "applicationEnd": "2026-12-11",
+      "service": "education",
+      "phone": ""
+    },
+    {
+      "svcId": "S261208155214965562",
+      "title": "[청년도전지원사업] 전문가 특강부터 실전 모의면접, 참여 기념품까지!",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "청년정보",
+      "place": "서울청년센터 강북",
+      "area": "강북구",
+      "target": "청년",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208155214965562",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796713392742N3LI7XV0RQJQAODYKKM5QNNUF",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-11",
+      "service": "education",
+      "phone": "02-908-8234"
+    },
+    {
       "svcId": "S261112170357812142",
       "title": "(월,수,금) 메이커스쿨 도봉 '4차산업교구' 프로그램",
       "status": "접수중",
@@ -1086,23 +1069,6 @@
       "phone": ""
     },
     {
-      "svcId": "S261207085120593860",
-      "title": "[서울청년센터성북] 12월 티톡 나의 겨울에 꽃이 피는 날",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "청년정보",
-      "place": "서울청년센터 성북",
-      "area": "성북구",
-      "target": "청년",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261207085120593860",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796617276989RRDM5ZYFP6UU5PZL1WSFY234J",
-      "applicationStart": "2026-12-07",
-      "applicationEnd": "2026-12-11",
-      "service": "education",
-      "phone": ""
-    },
-    {
       "svcId": "S260114180626282983",
       "title": "북부종합사회복지관 소나무학교 신입생 모집",
       "status": "접수중",
@@ -1118,23 +1084,6 @@
       "applicationEnd": "2027-02-28",
       "service": "education",
       "phone": "02-934-7711"
-    },
-    {
-      "svcId": "S261201140519973949",
-      "title": "명사초청 특별 강연 - 사람과 도시를 바꾸는 생각 (레드로드예술실험센터)",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "교양/어학",
-      "place": "레드로드예술실험센터",
-      "area": "마포구",
-      "target": "제한없음",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261201140519973949",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796101519002HVVKEKDS533S2VQNTX1JSDT5R",
-      "applicationStart": "2026-12-01",
-      "applicationEnd": "2026-12-09",
-      "service": "education",
-      "phone": "02-322-6164"
     },
     {
       "svcId": "S261019141333223259",
@@ -1165,6 +1114,23 @@
       "pay": "유료",
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261023161639685459",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17930602367066J7FR9IOLU4YQ1REK1DDEQHOM",
+      "applicationStart": "2026-10-25",
+      "applicationEnd": "2026-12-30",
+      "service": "education",
+      "phone": "02-6958-7056"
+    },
+    {
+      "svcId": "S261023162909946017",
+      "title": "★마포365천문대_주말 관측 프로그램_초등학생 이상",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "자연/과학",
+      "place": "마포365천문대",
+      "area": "마포구",
+      "target": "성인, 청소년(초등학생 ~ 고등학생)",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261023162909946017",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179306037068557ZQXRFNIQJ5GDM1PRSFQBXCQ",
       "applicationStart": "2026-10-25",
       "applicationEnd": "2026-12-30",
       "service": "education",
@@ -1251,26 +1217,9 @@
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260424135839671424",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1787189269220RXZUL21L2U3UEIW1V7CJNPRFU",
       "applicationStart": "2026-09-01",
-      "applicationEnd": "2027-01-07",
+      "applicationEnd": "2027-12-30",
       "service": "education",
       "phone": "02-2147-2110"
-    },
-    {
-      "svcId": "S261204151741064792",
-      "title": "중랑구 환경교육센터 '시작이 반, 당신을 위한 제로웨이스트 라이프'",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "자연/과학",
-      "place": "중랑구 환경교육센터",
-      "area": "중랑구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204151741064792",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796365257047ZMC6MWKCHE1HFEX09UJOBR0TZ",
-      "applicationStart": "2026-12-04",
-      "applicationEnd": "2026-12-08",
-      "service": "education",
-      "phone": "02-3423-2981"
     },
     {
       "svcId": "S261204152733550681",
@@ -1324,6 +1273,23 @@
       "phone": "02-3423-2981"
     },
     {
+      "svcId": "S261118164457493480",
+      "title": "서울숲, 정원이 즐겁다(겨울 나무)",
+      "status": "접수중",
+      "maxClass": "교육강좌",
+      "minClass": "자연/과학",
+      "place": "서울숲 군마상",
+      "area": "성동구",
+      "target": "성인",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118164457493480",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794987953295MZMJ7LY1WWGMKMG3KFK64CWJT",
+      "applicationStart": "2026-11-25",
+      "applicationEnd": "2026-12-28",
+      "service": "education",
+      "phone": "02-460-2909(주중 9:00~16:00)"
+    },
+    {
       "svcId": "S261205094007570681",
       "title": "중랑구 환경교육센터 '자연과 사람을 잇는 환경교육자의 길'",
       "status": "접수중",
@@ -1373,23 +1339,6 @@
       "applicationEnd": "2026-12-28",
       "service": "education",
       "phone": "02-2133-7855"
-    },
-    {
-      "svcId": "S261118164457493480",
-      "title": "서울숲, 정원이 즐겁다(겨울 나무)",
-      "status": "접수중",
-      "maxClass": "교육강좌",
-      "minClass": "자연/과학",
-      "place": "서울숲 군마상",
-      "area": "성동구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261118164457493480",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794987953295MZMJ7LY1WWGMKMG3KFK64CWJT",
-      "applicationStart": "2026-11-25",
-      "applicationEnd": "2026-12-28",
-      "service": "education",
-      "phone": "02-460-2909(주중 9:00~16:00)"
     },
     {
       "svcId": "S261127094256947273",
@@ -1456,23 +1405,6 @@
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795132965341TE6FYEUO0ET9P7B85J5Q5T1T2",
       "applicationStart": "2026-11-24",
       "applicationEnd": "2026-12-13",
-      "service": "culture",
-      "phone": "02-426-0755"
-    },
-    {
-      "svcId": "S261120090745913025",
-      "title": "(고덕)(일)깃털달린 한강 친구들을 찾아라",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "공원탐방",
-      "place": "광나루한강공원>고덕수변생태공원",
-      "area": "강동구",
-      "target": "가족",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120090745913025",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795133376512LGJEYALAPHBCTS5EKKHWVFCBZ",
-      "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-20",
       "service": "culture",
       "phone": "02-426-0755"
     },
@@ -1681,6 +1613,23 @@
       "phone": "02-2128-2090"
     },
     {
+      "svcId": "S261120090809504161",
+      "title": "(토)다함께 숲향차",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "공원탐방",
+      "place": "남산 한남유아숲체험원",
+      "area": "중구",
+      "target": "성인(성인만 가능)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120090809504161",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795134485655D511JDZ5EV7Q28A7OUHOIGTSR",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-17",
+      "service": "culture",
+      "phone": "02-3783-5998"
+    },
+    {
       "svcId": "S261125091929353837",
       "title": "한남 숲놀이터 (안녕 겨울 숲, 안녕 정원 숲)",
       "status": "접수중",
@@ -1783,23 +1732,6 @@
       "phone": "02-766-8520"
     },
     {
-      "svcId": "S261130134018304023",
-      "title": "[서울약령시한의약박물관] 박물관장과 함께 하는 서울약령시 스토리워크 Story Walk",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "문화행사",
-      "place": "동대문구청 서울한방진흥센터",
-      "area": "동대문구",
-      "target": "제한없음(누구나)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130134018304023",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17960142218824HGHKE4791UHA5AZ9VXEVUOSC",
-      "applicationStart": "2026-11-30",
-      "applicationEnd": "2026-12-22",
-      "service": "culture",
-      "phone": ""
-    },
-    {
       "svcId": "S261019100650260236",
       "title": "(일) 2026년 11~12월 서울한양도성 스탬프투어 무료해설 정기프로그램",
       "status": "접수중",
@@ -1834,40 +1766,6 @@
       "phone": "02-3425-6455"
     },
     {
-      "svcId": "S220914143951029032",
-      "title": "[공평도시유적전시관] 전시 해설 운영",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "전시/관람",
-      "place": "공평도시유적전시관",
-      "area": "종로구",
-      "target": "제한없음(유아 및 노인 등 노약자 동반시 보호자 필수 참석)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S220914143951029032",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1663134299716AER80SP5BCAZQ51YOH6F5SSL1",
-      "applicationStart": "2025-09-23",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-724-0135"
-    },
-    {
-      "svcId": "S260110114252691169",
-      "title": "서울식물원 프로그램 현장결제",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "공원탐방",
-      "place": "서울식물원",
-      "area": "강서구",
-      "target": "제한없음",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260110114252691169",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768013068804HJIOPXJQ9RML56UG717WOJAJA",
-      "applicationStart": "2026-01-11",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-2104-9797"
-    },
-    {
       "svcId": "S261120091130351944",
       "title": "[서울식물원/생태/토요일/가족/12월] 식물문화센터: Go Green! 토요일",
       "status": "접수중",
@@ -1885,21 +1783,21 @@
       "phone": "02-2104-9797"
     },
     {
-      "svcId": "S261120091410006048",
-      "title": "[서울식물원/일요일/가족/12월] 식물문화센터: 가족과 함께하는 식물원 산책",
+      "svcId": "S261122133450970828",
+      "title": "모여라, 탐조단!",
       "status": "접수중",
       "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "서울식물원>숲문화학교",
-      "area": "강서구",
-      "target": "유아(6세 이상 유아동반 가족), 초등학생(초등학생동반 가족)",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120091410006048",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17951337075069O9L3NB2HD7ZDNOUUGI9TB81M",
-      "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-25",
+      "minClass": "공원탐방",
+      "place": "암사생태공원",
+      "area": "강동구",
+      "target": "제한없음",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261122133450970828",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17953225269361TGAUCL70GJKRSZ9KKL9TP0O2",
+      "applicationStart": "2026-11-22",
+      "applicationEnd": "2026-12-19",
       "service": "culture",
-      "phone": "02-2104-9797"
+      "phone": ""
     },
     {
       "svcId": "S261122131944412130",
@@ -1919,6 +1817,23 @@
       "phone": "02-2104-9796"
     },
     {
+      "svcId": "S261119092026153194",
+      "title": "[서울식물원/화,목,토/12월/누구나] 정원지원실 기획전시 연계 : 초록, 손으로",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "서울식물원",
+      "area": "강서구",
+      "target": "제한없음(초등학생 이하 보호자 동반 필수)",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119092026153194",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795051266052WCODSK5GFYSW2IWAEHMI1CDMR",
+      "applicationStart": "2026-11-25",
+      "applicationEnd": "2026-12-27",
+      "service": "culture",
+      "phone": "02-2104-9788"
+    },
+    {
       "svcId": "S220701094805313861",
       "title": "마포구 심폐소생술 교육 (마포구 응급처치교육)",
       "status": "접수중",
@@ -1936,8 +1851,42 @@
       "phone": "02-3153-9129"
     },
     {
-      "svcId": "S261121102230550523",
-      "title": "[서울식물원/겨울축제/일요일/12월] 릴레이강연, 정원 인문학 살롱: 에밀리 디킨슨과 박완서의 정원, 봄에의 믿음",
+      "svcId": "S220914143951029032",
+      "title": "[공평도시유적전시관] 전시 해설 운영",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "전시/관람",
+      "place": "공평도시유적전시관",
+      "area": "종로구",
+      "target": "제한없음(유아 및 노인 등 노약자 동반시 보호자 필수 참석)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S220914143951029032",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1663134299716AER80SP5BCAZQ51YOH6F5SSL1",
+      "applicationStart": "2025-09-23",
+      "applicationEnd": "2026-12-31",
+      "service": "culture",
+      "phone": "02-724-0135"
+    },
+    {
+      "svcId": "S261204150207483004",
+      "title": "경교장 전시해설 사전예약 (12월)",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "전시/관람",
+      "place": "경교장(사적 제465호)",
+      "area": "종로구",
+      "target": "제한없음",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261204150207483004",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17963644012340B9EBQ5LQ3A3XB2ZJYQK9MIJ2",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-30",
+      "service": "culture",
+      "phone": "02-735-2038"
+    },
+    {
+      "svcId": "S261121101911712128",
+      "title": "[서울식물원/겨울축제/토요일/12월] 릴레이강연, 정원 인문학 살롱: 토지에 피어난 꽃, 박경리의 정원 - 박경리",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "문화행사",
@@ -1945,29 +1894,29 @@
       "area": "강서구",
       "target": "제한없음(초등학생 이상 누구나)",
       "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261121102230550523",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795224490530YYKV9XKKDTF2WV4G8IW0EMZ35",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261121101911712128",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795224022248CYHPEL6D0O3EMVJVYYOGLTSW0",
       "applicationStart": "2026-12-01",
-      "applicationEnd": "2026-12-12",
+      "applicationEnd": "2026-12-11",
       "service": "culture",
       "phone": "02-2104-9797"
     },
     {
-      "svcId": "S261120163552713805",
-      "title": "암사생태공원의 새 이야기",
+      "svcId": "S261208121519961614",
+      "title": "석호정 활쏘기",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "공원탐방",
-      "place": "암사생태공원",
-      "area": "강동구",
-      "target": "제한없음",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120163552713805",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795160372073FYKQM8Y5HLGD5B9ZVNAOX6JZG",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-31",
+      "place": "중부공원여가센터>국궁장(석호정)",
+      "area": "",
+      "target": "성인(성인(유료))",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208121519961614",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=179669978890915NJFWNXVRV2YNZ3BJHJEPVE4",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-20",
       "service": "culture",
-      "phone": ""
+      "phone": "02-2266-0665"
     },
     {
       "svcId": "S251211152049329500",
@@ -2021,6 +1970,40 @@
       "phone": "02-3399-2900"
     },
     {
+      "svcId": "S261112144700621229",
+      "title": "[단체예약]2027년 서울생활사박물관 어린이체험실 '옴팡' 관람 단체 예약",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "전시/관람",
+      "place": "서울생활사박물관",
+      "area": "노원구",
+      "target": "어린이(보호자인원포함)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261112144700621229",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794462628399NLUJ425F2WYL8HRV7CAQTLUL4",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2027-12-31",
+      "service": "culture",
+      "phone": "02-3399-2900"
+    },
+    {
+      "svcId": "S260109144637470874",
+      "title": "(난지생태습지원/연간) 한강생태 유아놀이 '2026'",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "공원탐방",
+      "place": "난지수변생태학습센터",
+      "area": "마포구",
+      "target": "제한없음(유치원 또는 어린이집 기관)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260109144637470874",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17679393859489CSS18N2649IY8FSCLGZP5T4B",
+      "applicationStart": "2026-01-09",
+      "applicationEnd": "2026-12-31",
+      "service": "culture",
+      "phone": "02-305-1333"
+    },
+    {
       "svcId": "S251231101302003815",
       "title": "한강 생태 유아 놀이 프로그램 모집",
       "status": "접수중",
@@ -2072,6 +2055,23 @@
       "phone": "02-784-0545"
     },
     {
+      "svcId": "S261124123241399728",
+      "title": "반가워,샛강의 겨울 친구들",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "공원탐방",
+      "place": "여의샛강생태체험관(여의도샛강생태공원 방문자센터)",
+      "area": "영등포구",
+      "target": "제한없음(누구나(아동은 보호자 동반 필수 7세이상))",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124123241399728",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795491161084N19RA22WOBNXVSF8BCJZLBHAC",
+      "applicationStart": "2026-11-24",
+      "applicationEnd": "2026-12-13",
+      "service": "culture",
+      "phone": "02-784-0545"
+    },
+    {
       "svcId": "S261124124121456719",
       "title": "역사와 신화 속 나무이야기",
       "status": "접수중",
@@ -2087,23 +2087,6 @@
       "applicationEnd": "2026-12-23",
       "service": "culture",
       "phone": "02-784-0545"
-    },
-    {
-      "svcId": "S260109144637470874",
-      "title": "(난지생태습지원/연간) 한강생태 유아놀이 '2026'",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "공원탐방",
-      "place": "난지수변생태학습센터",
-      "area": "마포구",
-      "target": "제한없음(유치원 또는 어린이집 기관)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260109144637470874",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17679393859489CSS18N2649IY8FSCLGZP5T4B",
-      "applicationStart": "2026-01-09",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-305-1333"
     },
     {
       "svcId": "S261123144357018373",
@@ -2155,23 +2138,6 @@
       "applicationEnd": "2026-12-31",
       "service": "culture",
       "phone": "02-305-1333"
-    },
-    {
-      "svcId": "S261106113301822114",
-      "title": "찾아라! 용산공원 - 보드게임(4~6학년 대상)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "용산도시기억전시관",
-      "area": "용산구",
-      "target": "초등학생(4~6학년)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261106113301822114",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17939327484696Q2XOVOHRI1IQ1UAXTLNORDCS",
-      "applicationStart": "2026-11-06",
-      "applicationEnd": "2026-12-21",
-      "service": "culture",
-      "phone": "02-3785-2590"
     },
     {
       "svcId": "S261117131359537359",
@@ -2276,74 +2242,6 @@
       "phone": "02-2147-3246"
     },
     {
-      "svcId": "S261103134909076480",
-      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 판소리",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "석촌호수 아뜰리에",
-      "area": "송파구",
-      "target": "성인, 청소년",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103134909076480",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681462836EC1ZPIYDNZ0JEVIW9DSMR3M6K",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-29",
-      "service": "culture",
-      "phone": "02-2147-3246"
-    },
-    {
-      "svcId": "S261103135308554491",
-      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 필라테스",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "석촌호수 아뜰리에",
-      "area": "송파구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135308554491",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17936816323287LIBHKT8YTY1C1BNLCC154IQY",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-29",
-      "service": "culture",
-      "phone": "02-2147-3246"
-    },
-    {
-      "svcId": "S261103135716221203",
-      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 밸리댄스",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "석촌호수 아뜰리에",
-      "area": "송파구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135716221203",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681872629UO6QKDF2ASPWV9Q0MKO98XLLJ",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-29",
-      "service": "culture",
-      "phone": "02-2147-3246"
-    },
-    {
-      "svcId": "S261103135945867492",
-      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 코레오그래피",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "석촌호수 아뜰리에",
-      "area": "송파구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135945867492",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793682020553M2BKEWQRLI7V4AR8F0KCGSRPR",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-29",
-      "service": "culture",
-      "phone": "02-2147-3246"
-    },
-    {
       "svcId": "S261103140208764871",
       "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 라인댄스",
       "status": "접수중",
@@ -2378,6 +2276,23 @@
       "phone": "02-2147-3246"
     },
     {
+      "svcId": "S261103140744429865",
+      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 클래식 성악",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "석촌호수 아뜰리에",
+      "area": "송파구",
+      "target": "성인, 청소년",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103140744429865",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793682492253E81318CC01A2DZHWLA47WAORH",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-30",
+      "service": "culture",
+      "phone": "02-2147-3246"
+    },
+    {
       "svcId": "S261103140945275750",
       "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 정가",
       "status": "접수중",
@@ -2389,6 +2304,23 @@
       "pay": "무료",
       "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103140945275750",
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793683495340YAKG59FC60X5U97368TWO36FD",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-30",
+      "service": "culture",
+      "phone": "02-2147-3246"
+    },
+    {
+      "svcId": "S261103141140763088",
+      "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 소울댄스",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "석촌호수 아뜰리에",
+      "area": "송파구",
+      "target": "성인, 청소년",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103141140763088",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793682737249C3F26NMBUXMMM0XFN2GPA7SKJ",
       "applicationStart": "2026-11-20",
       "applicationEnd": "2026-12-30",
       "service": "culture",
@@ -2446,6 +2378,23 @@
       "phone": "02-2266-0665"
     },
     {
+      "svcId": "S261208122027645441",
+      "title": "활쏘기 체험교육장(대학생)",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "공원탐방",
+      "place": "중부공원여가센터>국궁장(석호정)",
+      "area": "",
+      "target": "성인(성인(유료))",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208122027645441",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796700094465IID717GQ6ZS8YTWPWQO5MV48T",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-19",
+      "service": "culture",
+      "phone": "02-2266-0665"
+    },
+    {
       "svcId": "S260814130316259487",
       "title": "[G밸리산업박물관] 2026년 하반기 가족(초등 4~6학년) 대상 교육 <국인씨의 성장앨범> (토 오전)",
       "status": "접수중",
@@ -2478,6 +2427,23 @@
       "applicationEnd": "2026-12-18",
       "service": "culture",
       "phone": "02-6734-6910,6909"
+    },
+    {
+      "svcId": "S261123225543876889",
+      "title": "구로 정원지원센터 원데이클래스 (12월)",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "구로구 정원지원센터",
+      "area": "구로구",
+      "target": "성인(구로구민)",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123225543876889",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17954423853866HJ2ODMS76C3D13WH8PZ8HTFV",
+      "applicationStart": "2026-11-24",
+      "applicationEnd": "2026-12-31",
+      "service": "culture",
+      "phone": "02-2612-3050"
     },
     {
       "svcId": "S261120093514081268",
@@ -2582,23 +2548,6 @@
       "phone": "02-2116-0559"
     },
     {
-      "svcId": "S260506210200244808",
-      "title": "[노원정원지원센터/목,토] - 반려식물학교 12월 '원데이 플랜트: 겨울숲리스'",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "노원정원지원센터",
-      "area": "노원구",
-      "target": "성인(18세 이상)",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260506210200244808",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1778068943325SUUVZHLXVCLZLIIF6EF3WJ5VO",
-      "applicationStart": "2026-11-10",
-      "applicationEnd": "2026-12-19",
-      "service": "culture",
-      "phone": "02-2116-0536"
-    },
-    {
       "svcId": "S260507114044540823",
       "title": "[노원정원지원센터] - (상시/방문) 12월 반려식물클리닉",
       "status": "접수중",
@@ -2633,8 +2582,8 @@
       "phone": "02-830-8426"
     },
     {
-      "svcId": "S261111104046743832",
-      "title": "[서울퓨처랩] 12월 | AI 웹툰 공작소",
+      "svcId": "S261111103557188750",
+      "title": "[서울퓨처랩] 12월 | 로봇 올림픽",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "교육체험",
@@ -2642,8 +2591,8 @@
       "area": "강서구",
       "target": "성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111104046743832",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361263436KMLKDS6250A1RV827POD11S2B",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111103557188750",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361004618NTZBDH3OZ4XPGIPF9XFU1QFJX",
       "applicationStart": "2026-11-20",
       "applicationEnd": "2026-12-31",
       "service": "culture",
@@ -2701,8 +2650,8 @@
       "phone": "02-830-8426"
     },
     {
-      "svcId": "S261111104251358780",
-      "title": "[서울퓨처랩] 12월 | 미래 옷 연구소",
+      "svcId": "S261111104046743832",
+      "title": "[서울퓨처랩] 12월 | AI 웹툰 공작소",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "교육체험",
@@ -2710,8 +2659,8 @@
       "area": "강서구",
       "target": "성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111104251358780",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361386822288LBQVEL4FZFZAQ758PW1USZ",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111104046743832",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361263436KMLKDS6250A1RV827POD11S2B",
       "applicationStart": "2026-11-20",
       "applicationEnd": "2026-12-31",
       "service": "culture",
@@ -2748,6 +2697,23 @@
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795567987578JAP5XVRP4I9QV4T7ZF85YGM37",
       "applicationStart": "2026-11-26",
       "applicationEnd": "2026-12-30",
+      "service": "culture",
+      "phone": "02-830-8426"
+    },
+    {
+      "svcId": "S261208141426211631",
+      "title": "(1월)★네온 무드등 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] Neon and Be on!",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "전시/관람",
+      "place": "금천 순이의 집 [구로공단 노동자생활체험관]",
+      "area": "금천구",
+      "target": "제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208141426211631",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796707436629NEGPR28ZGCILKD1EBUZ9245RT",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2027-01-30",
       "service": "culture",
       "phone": "02-830-8426"
     },
@@ -2837,8 +2803,8 @@
       "phone": "02-2063-3461"
     },
     {
-      "svcId": "S261111103557188750",
-      "title": "[서울퓨처랩] 12월 | 로봇 올림픽",
+      "svcId": "S261111104251358780",
+      "title": "[서울퓨처랩] 12월 | 미래 옷 연구소",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "교육체험",
@@ -2846,29 +2812,12 @@
       "area": "강서구",
       "target": "성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111103557188750",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361004618NTZBDH3OZ4XPGIPF9XFU1QFJX",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261111104251358780",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794361386822288LBQVEL4FZFZAQ758PW1USZ",
       "applicationStart": "2026-11-20",
       "applicationEnd": "2026-12-31",
       "service": "culture",
       "phone": "02-2063-3461"
-    },
-    {
-      "svcId": "S251205110536031129",
-      "title": "북촌문화센터 해설(한국어)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "북촌문화센터",
-      "area": "종로구",
-      "target": "성인(13세 이상), 청소년(13세 이상)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251205110536031129",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17731912870154AET4VO47F8V4DT6JVM8RBPB8",
-      "applicationStart": "2025-12-18",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-741-1033"
     },
     {
       "svcId": "S261111104610113526",
@@ -3245,23 +3194,6 @@
       "phone": ""
     },
     {
-      "svcId": "S261123225543876889",
-      "title": "구로 정원지원센터 원데이클래스 (12월)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "구로구 정원지원센터",
-      "area": "구로구",
-      "target": "성인(구로구민)",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261123225543876889",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17954423853866HJ2ODMS76C3D13WH8PZ8HTFV",
-      "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-2612-3050"
-    },
-    {
       "svcId": "S260304140838365467",
       "title": "[서대문구] (12월말까지 연장) 안산치유의 숲길-정원치유 '흙에 살리라'<목요일 오후>",
       "status": "접수중",
@@ -3381,23 +3313,6 @@
       "phone": ""
     },
     {
-      "svcId": "S261130164436747402",
-      "title": "서대문구 안산 치유의 숲길(토요일)-12월 특별 프로그램 [숲과 정원에서 찾는 감각 처방]",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "산림여가",
-      "place": "안산공원관리사무소",
-      "area": "서대문구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130164436747402",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796274821312GKOWSTBI61D730ISXC3BDMM2D",
-      "applicationStart": "2026-11-30",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-3140-4863"
-    },
-    {
       "svcId": "S240429112658694635",
       "title": "[개인ㆍ단체관람]서울백제어린이박물관 주말 및 공휴일 상설전시 관람 모집 안내",
       "status": "접수중",
@@ -3500,6 +3415,23 @@
       "phone": "02-920-4300~4301"
     },
     {
+      "svcId": "S251205110536031129",
+      "title": "북촌문화센터 해설(한국어)",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "북촌문화센터",
+      "area": "종로구",
+      "target": "성인(13세 이상), 청소년(13세 이상)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S251205110536031129",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17731912870154AET4VO47F8V4DT6JVM8RBPB8",
+      "applicationStart": "2025-12-18",
+      "applicationEnd": "2026-12-31",
+      "service": "culture",
+      "phone": "02-741-1033"
+    },
+    {
       "svcId": "S260219093820148679",
       "title": "북촌문화센터 특별해설(토) '한옥의 아침 : 생활 이야기'",
       "status": "접수중",
@@ -3515,6 +3447,40 @@
       "applicationEnd": "2026-12-31",
       "service": "culture",
       "phone": "02-741-1033"
+    },
+    {
+      "svcId": "S261126144726347159",
+      "title": "북촌도락 : 동지, 작은 설의 하루",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "문화행사",
+      "place": "북촌문화센터",
+      "area": "종로구",
+      "target": "어린이(10세 이상), 청소년(13세 이상)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261126144726347159",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796343867906RR1HFQRXYLZ8IUB67B68KYG08",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-11",
+      "service": "culture",
+      "phone": "02-741-1033"
+    },
+    {
+      "svcId": "S261125201917561169",
+      "title": "(주말)해설이 있는 한양도성_성벽흔적구간(성북권역)",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "문화행사",
+      "place": "한성대입구역 5번출구(지하철역사 내)",
+      "area": "",
+      "target": "가족(초등1학년 이상), 성인",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125201917561169",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17956055883091VRTK6LT11KET7MGD4RVHVWM7",
+      "applicationStart": "2026-11-26",
+      "applicationEnd": "2026-12-10",
+      "service": "culture",
+      "phone": "02-2133-2657"
     },
     {
       "svcId": "S261118145534653397",
@@ -3670,8 +3636,8 @@
       "phone": "02-2155-6869"
     },
     {
-      "svcId": "S261122133450970828",
-      "title": "모여라, 탐조단!",
+      "svcId": "S261120163552713805",
+      "title": "암사생태공원의 새 이야기",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "공원탐방",
@@ -3679,10 +3645,10 @@
       "area": "강동구",
       "target": "제한없음",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261122133450970828",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17953225269361TGAUCL70GJKRSZ9KKL9TP0O2",
-      "applicationStart": "2026-11-22",
-      "applicationEnd": "2026-12-19",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120163552713805",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795160372073FYKQM8Y5HLGD5B9ZVNAOX6JZG",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-31",
       "service": "culture",
       "phone": ""
     },
@@ -3700,23 +3666,6 @@
       "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1770870729334ZT25H8WOP8RMDCCFM2SW0SY0A",
       "applicationStart": "2026-02-13",
       "applicationEnd": "2026-12-12",
-      "service": "culture",
-      "phone": "02-806-9419 / 02-2627-1679"
-    },
-    {
-      "svcId": "S261119164159207287",
-      "title": "[금천구] 금천정원지원센터 정원프로그램(12월)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "금천정원지원센터",
-      "area": "금천구",
-      "target": "제한없음",
-      "pay": "유료(요금안내문의)",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119164159207287",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795076633408ZHNTD4KOZ7OYN49PKWXOKRVKP",
-      "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-26",
       "service": "culture",
       "phone": "02-806-9419 / 02-2627-1679"
     },
@@ -3806,36 +3755,19 @@
       "phone": "02-2116-0897"
     },
     {
-      "svcId": "S261107150215393258",
-      "title": "[12월 송파 청년아티스트센터 프로그램] 희미하게 그리기 (성인/무료)",
+      "svcId": "S261107163701302269",
+      "title": "[12월 송파 청년아티스트센터 프로그램] 크리스마스 카드 만들고 소중한 사람에게 편지 쓰기! (초등학생/무료)",
       "status": "접수중",
       "maxClass": "문화체험",
       "minClass": "교육체험",
       "place": "송파 청년아티스트센터",
       "area": "송파구",
-      "target": "성인",
+      "target": "초등학생",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261107150215393258",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794031659685YBIEKRKCFYBXY2MBCT2QC5E3I",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261107163701302269",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17940371662372HUOW4F688GX3SB6A5QXOX9LQ",
       "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-22",
-      "service": "culture",
-      "phone": "070-4062-2800, 070-4001-2800"
-    },
-    {
-      "svcId": "S261107162131515516",
-      "title": "[12월 송파 청년아티스트센터 오픈스튜디오] 나를 이어주는 것들 (성인/무료)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "송파 청년아티스트센터",
-      "area": "송파구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261107162131515516",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795139640178SWTX62QRIBPIHFSB6YBSE786I",
-      "applicationStart": "2026-11-24",
-      "applicationEnd": "2026-12-10",
+      "applicationEnd": "2026-12-12",
       "service": "culture",
       "phone": "070-4062-2800, 070-4001-2800"
     },
@@ -3872,23 +3804,6 @@
       "applicationEnd": "2026-12-29",
       "service": "culture",
       "phone": "070-4062-2800, 070-4001-2800"
-    },
-    {
-      "svcId": "S261126173534531767",
-      "title": "[서울둘레길안내센터] 눈꽃트레킹 2차 12/9(수)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "산림여가",
-      "place": "구파발역 3번출구 뒤 나무조형물 앞",
-      "area": "",
-      "target": "제한없음",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261126173534531767",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17956830043071Q71OIWZK7MM7OLOVXD28PT3C",
-      "applicationStart": "2026-12-01",
-      "applicationEnd": "2026-12-08",
-      "service": "culture",
-      "phone": "02-779-7903"
     },
     {
       "svcId": "S261119164334771452",
@@ -4044,6 +3959,23 @@
       "phone": ""
     },
     {
+      "svcId": "S261208150535652249",
+      "title": "전통공예체험 자개 휴대용 옷솔(먼지 클리너) 만들기 원데이클래스",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "교육체험",
+      "place": "잠실한강공원 사각사각플레이스",
+      "area": "송파구",
+      "target": "성인, 어린이, 청소년",
+      "pay": "유료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261208150535652249",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796710038670Q4FUT1J1U75ZCMYGPJHW4FDYV",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-31",
+      "service": "culture",
+      "phone": ""
+    },
+    {
       "svcId": "S260612132437242335",
       "title": "마포 스마트팜 체험관 견학",
       "status": "접수중",
@@ -4061,21 +3993,21 @@
       "phone": "02-3153-9243"
     },
     {
-      "svcId": "S261130104703915358",
-      "title": "「탑골공원 및 원각사지 십층석탑」공개관람",
+      "svcId": "S260326130959143426",
+      "title": "홍건익가옥 정기 도슨트",
       "status": "접수중",
       "maxClass": "문화체험",
-      "minClass": "전시/관람",
-      "place": "탑골공원",
+      "minClass": "교육체험",
+      "place": "홍건익가옥",
       "area": "종로구",
       "target": "제한없음",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130104703915358",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796279353974I4G32S59E0HTXD23MTFB5ODP3",
-      "applicationStart": "2026-12-07",
-      "applicationEnd": "2027-01-07",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260326130959143426",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1774498198969E73BJSTD13SHHVZQLUVNJ9N7R",
+      "applicationStart": "2026-04-01",
+      "applicationEnd": "2026-12-31",
       "service": "culture",
-      "phone": "02-2148-2043"
+      "phone": "02-735-1374"
     },
     {
       "svcId": "S261130140350271122",
@@ -4095,23 +4027,6 @@
       "phone": "02-2148-2043"
     },
     {
-      "svcId": "S261117210327405671",
-      "title": "[길동생태문화센터] 겨울철 가드닝 프로그램(서울형 정원처방)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "길동생태문화센터",
-      "area": "강동구",
-      "target": "성인",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261117210327405671",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794917037483LKSDN4XDR2ADMRATFGH87AWH9",
-      "applicationStart": "2026-11-18",
-      "applicationEnd": "2026-12-08",
-      "service": "culture",
-      "phone": "02-460-2944"
-    },
-    {
       "svcId": "S260424104437486798",
       "title": "중구 반려식물 클리닉",
       "status": "접수중",
@@ -4127,23 +4042,6 @@
       "applicationEnd": "2026-12-31",
       "service": "culture",
       "phone": "02-3396-5865"
-    },
-    {
-      "svcId": "S260326130959143426",
-      "title": "홍건익가옥 정기 도슨트",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "홍건익가옥",
-      "area": "종로구",
-      "target": "제한없음",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260326130959143426",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1774498198969E73BJSTD13SHHVZQLUVNJ9N7R",
-      "applicationStart": "2026-04-01",
-      "applicationEnd": "2026-12-31",
-      "service": "culture",
-      "phone": "02-735-1374"
     },
     {
       "svcId": "S261119164600390690",
@@ -4197,21 +4095,21 @@
       "phone": "02-2600-6191"
     },
     {
-      "svcId": "S261112173621718783",
-      "title": "(토)서울 정원문화힐링센터(가드닝라운지, 서울정원문화힐링센터)_12월 프로그램 예약 안내",
+      "svcId": "S261125101346379472",
+      "title": "(토) 내친구서울관 도슨트 프로그램",
       "status": "접수중",
       "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "서울 정원문화힐링센터",
-      "area": "중구",
-      "target": "성인",
-      "pay": "유료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261112173621718783",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17944750654918VZ4EC6380AAT1500L3CR4P75",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-19",
+      "minClass": "전시/관람",
+      "place": "서울갤러리 내친구서울관",
+      "area": "",
+      "target": "제한없음",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125101346379472",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17955692612373MO1JPXH162KXIIM9GOBHBPRQ",
+      "applicationStart": "2026-11-25",
+      "applicationEnd": "2026-12-26",
       "service": "culture",
-      "phone": "02-2133-9366"
+      "phone": "02-6731-4200"
     },
     {
       "svcId": "S260506122510832177",
@@ -4248,23 +4146,6 @@
       "phone": "02-3291-5515"
     },
     {
-      "svcId": "S261120101425534733",
-      "title": "계절특별) 한국숲정원 빛의산책",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "공원탐방",
-      "place": "한국숲정원",
-      "area": "용산구",
-      "target": "성인(성인만 가능)",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120101425534733",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17951383844928JKDIR25Y08W9ONSPSY1SP05L",
-      "applicationStart": "2026-11-20",
-      "applicationEnd": "2026-12-17",
-      "service": "culture",
-      "phone": "02-3783-5998"
-    },
-    {
       "svcId": "S261111160242432890",
       "title": "(일요일 )백련산숲속치유센터 겨울 산림치유프로그램 [청춘, 숲을 품다]",
       "status": "접수중",
@@ -4280,23 +4161,6 @@
       "applicationEnd": "2026-12-18",
       "service": "culture",
       "phone": "02-3140-8383"
-    },
-    {
-      "svcId": "S261116212316021820",
-      "title": "강북구 숲해설- 겨울나무 관찰하기",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "산림여가",
-      "place": "북한산 우이역 1번 출구",
-      "area": "강북구",
-      "target": "제한없음",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261116212316021820",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17948317952748LA5AKZ3812ZHEG0MMMOPVCJO",
-      "applicationStart": "2026-11-18",
-      "applicationEnd": "2026-12-09",
-      "service": "culture",
-      "phone": "02-901-6957"
     },
     {
       "svcId": "S261118174231495743",
@@ -4367,23 +4231,6 @@
       "phone": "02-3425-8770"
     },
     {
-      "svcId": "S261125133228944833",
-      "title": "[서대문구]백련산유아숲체험원-12월 주중 오후 숲체험 프로그램",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "백련산유아숲체험원>백련산유아숲체험원",
-      "area": "서대문구",
-      "target": "유아",
-      "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125133228944833",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795582032906FG9OY1HCFPZJSUKO4AYGMH0S2",
-      "applicationStart": "2026-11-25",
-      "applicationEnd": "2026-12-22",
-      "service": "culture",
-      "phone": ""
-    },
-    {
       "svcId": "S261122103611617757",
       "title": "[강서구] 목재문화체험장 - 발받침 만들기(12월)",
       "status": "접수중",
@@ -4399,6 +4246,40 @@
       "applicationEnd": "2026-12-10",
       "service": "culture",
       "phone": "02-2600-4180"
+    },
+    {
+      "svcId": "S261120101425534733",
+      "title": "계절특별) 한국숲정원 빛의산책",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "공원탐방",
+      "place": "한국숲정원",
+      "area": "용산구",
+      "target": "성인(성인만 가능)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120101425534733",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17951383844928JKDIR25Y08W9ONSPSY1SP05L",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-17",
+      "service": "culture",
+      "phone": "02-3783-5998"
+    },
+    {
+      "svcId": "S261206100117685551",
+      "title": "서울시립 사진미술관 : 작가와의 대화 vol.1",
+      "status": "접수중",
+      "maxClass": "문화체험",
+      "minClass": "문화행사",
+      "place": "서울시립 사진미술관",
+      "area": "도봉구",
+      "target": "제한없음(어린이 수업 제외)",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261206100117685551",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796518877415H5QG8ML4TLJPWKKZKXO9O6MFT",
+      "applicationStart": "2026-12-07",
+      "applicationEnd": "2026-12-17",
+      "service": "culture",
+      "phone": "02-2124-7628"
     },
     {
       "svcId": "S261021182232773653",
@@ -4418,21 +4299,21 @@
       "phone": "02-500-7030"
     },
     {
-      "svcId": "S261206100117685551",
-      "title": "서울시립 사진미술관 : 작가와의 대화 vol.1",
+      "svcId": "S261205110832414193",
+      "title": "[서울둘레길안내센터] 갓생챌린지 4차 12/17(목)",
       "status": "접수중",
       "maxClass": "문화체험",
-      "minClass": "문화행사",
-      "place": "서울시립 사진미술관",
-      "area": "도봉구",
-      "target": "제한없음(어린이 수업 제외)",
+      "minClass": "산림여가",
+      "place": "사가정공원",
+      "area": "중랑구",
+      "target": "청년",
       "pay": "무료",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261206100117685551",
-      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796518877415H5QG8ML4TLJPWKKZKXO9O6MFT",
-      "applicationStart": "2026-12-07",
-      "applicationEnd": "2026-12-17",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261205110832414193",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1796436890423C1JG21FXVHBKKKLT5C8RUF54O",
+      "applicationStart": "2026-12-08",
+      "applicationEnd": "2026-12-15",
       "service": "culture",
-      "phone": "02-2124-7628"
+      "phone": "02-779-7902"
     },
     {
       "svcId": "XML-gangseo6082-1",
@@ -4588,23 +4469,6 @@
       "phone": "02-2647-0775"
     },
     {
-      "svcId": "XML-3479",
-      "title": "[양육자(성인)] <ON가족 행복 키움소> 양육자 교육(양육 스트레스 해소를 위한 퍼스널 컬러 진단)",
-      "status": "접수중",
-      "maxClass": "문화체험",
-      "minClass": "교육체험",
-      "place": "거점 8호 우리동네키움센터 (모여Yo)",
-      "area": "마포구",
-      "target": "성인",
-      "pay": "무료",
-      "url": "https://umppa.seoul.go.kr/icare/user/chilProgrm/orgideaExprnCtzn/BD_selectOrgideaExprnCtzn.do?q_progrmCl=1000&q_placeCode=800&q_progrmSn=3479",
-      "image": "https://umppa.seoul.go.kr/icare/webcontent/icare/upload/orgideaExprnCtznFile/2026/11/17/96e55443-9d9d-4ee0-9f3f-bda1e825297b.jpg",
-      "applicationStart": "2026-11-18",
-      "applicationEnd": "2026-12-08",
-      "service": "culture",
-      "phone": "02-711-1006"
-    },
-    {
       "svcId": "XML-DB241103",
       "title": "서울형 키즈카페 도봉구 쌍문2동점(쌍문별 탐험대)",
       "status": "접수중",
@@ -4616,7 +4480,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB241103",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/12/27/70005b44-28c2-41e2-af6d-848bf0a5c663.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6205-6729"
@@ -4633,7 +4497,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR220801",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2022/8/31/8686dffb-411a-4760-a2bd-1acb2e7fa252.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2207-1123"
@@ -4650,7 +4514,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YF231001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/12/e8bdec58-d277-4fe6-9229-e89639b2e65c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-833-6077"
@@ -4667,7 +4531,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ221102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/8/4/eaa8991f-a8d1-48fd-bfaf-91f7e2b262c1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1474"
@@ -4684,7 +4548,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA240101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/11/19/1a2d7eb8-7af2-43c1-8eaa-cea5c80d009c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-867-2846"
@@ -4701,7 +4565,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DM250301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/13/142d4697-a150-4aa2-a481-e53af58967d8.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4922-0421"
@@ -4718,7 +4582,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB231201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/2/4/110cf71f-7052-4dc7-aef3-445b2e7fc6ac.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4190-8922"
@@ -4735,7 +4599,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD230201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/2/15/8c6ad9ce-f24c-4417-8c39-c28f5c429d59.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-9435"
@@ -4752,7 +4616,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB231202",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/11/25/d016fd6d-fd3c-487e-ace4-cb6124494d7c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-994-7456"
@@ -4769,7 +4633,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JN220501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/10/12/cc7e6615-0445-4635-a805-c3e82ce6c2f6.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-742-3320"
@@ -4786,7 +4650,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GJ230202",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/2/28/d43e98d6-d3b9-4736-a589-930723b52d53.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-467-1827"
@@ -4803,7 +4667,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GB230601",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/10/31/813748e2-05b2-46ca-ac0e-16580c3864b3.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-988-0271"
@@ -4820,7 +4684,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD230202",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/3/20/78b23e13-6977-4d96-877a-19c4d291daa4.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-9489"
@@ -4837,7 +4701,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC221101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/1/0a1822ca-868f-4383-b94c-445346cb0888.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2135-5946"
@@ -4854,7 +4718,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SD221201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/9/26/c7623498-6e2e-440d-815e-a4518b84b61e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6952-6799"
@@ -4870,8 +4734,8 @@
       "target": "유아",
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SC240801",
-      "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/8/30/f7d81049-f0ac-4d68-9f35-11c66d0e3191.jpg",
-      "applicationStart": "2026-12-08",
+      "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/8/bcc70270-abef-4bfb-a486-610e51de6917.jpg",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-525-9340"
@@ -4888,7 +4752,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB241102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/12/24/c299684d-cd30-41e1-ae1e-484dadc404f1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6952-6723"
@@ -4905,7 +4769,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD231201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/1/16/e65ecf4b-6a57-47f6-8c76-8e59fcf0aa56.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-7076"
@@ -4922,7 +4786,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SC231001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/3/15/9353f44d-49e2-4a0e-a280-abda29051109.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-577-9340"
@@ -4939,7 +4803,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS230801",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/9/15/f073a47a-5906-4f11-bcf9-b742411618b3.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2064-2731"
@@ -4956,7 +4820,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230901",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/10/5/c3f8273f-83a9-446a-8987-1c7a0ba378ae.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-824-0614"
@@ -4973,7 +4837,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP230802",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/5/38591cb2-5646-41d1-befb-1a40723dfc5d.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4948-1276"
@@ -4990,7 +4854,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD240101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/2/19/afc7359a-a37b-48fd-910d-1a8b053efd54.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-9398"
@@ -5007,7 +4871,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM240501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/18/dc5b7280-c694-46d9-b914-7f25e91b0dc7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-304-5501"
@@ -5024,7 +4888,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB231001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/28/636173db-3c38-4554-bf69-035fb5b290e9.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3492-7773"
@@ -5041,7 +4905,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GJ240401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/20/96e82cb2-aed9-4536-a7cd-78eca02971d1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-498-4445"
@@ -5058,7 +4922,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC231206",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/31/177d1d91-3128-4b61-81f7-b112861e3ce7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7700-9294"
@@ -5075,7 +4939,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR240501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/6/1/a1b4353d-50f1-4762-882c-98c91fd48880.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-438-4600"
@@ -5092,7 +4956,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC231201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/5/b4c417f8-e963-45f4-af0f-fc480da3c823.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2647-7507"
@@ -5109,7 +4973,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JG240301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/4/22/3d586de7-3a6c-4a86-8594-acde9ebe751b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-363-2628"
@@ -5126,7 +4990,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SC240404",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/9/9/6629315e-6373-4764-81bd-0cc2568b0fe3.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-523-9340"
@@ -5143,7 +5007,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ240701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/8/23/95aac10a-2e16-4ca8-97e2-445acfe81c7e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1477"
@@ -5160,7 +5024,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB240201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/4/12/c981b7b3-70e0-4cc5-afad-0ce8bd3dea8e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2241-0790"
@@ -5177,7 +5041,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP240401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/4/16/0f9a9a3b-3b6b-4fce-bd11-52d039defd3a.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4151-7061"
@@ -5194,7 +5058,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ230701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/8/4/c47df8b9-c49b-48e0-9c93-47fe99f4d99e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-823-4587"
@@ -5211,7 +5075,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM250102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/2/5/61ce86d8-60f9-4956-a86d-aaa7c1aa5fb3.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-393-1011"
@@ -5228,7 +5092,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JG250701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/8/11/ceeddfa5-88a5-4d48-894a-8ff503cf900b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2274-2625"
@@ -5245,7 +5109,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SD240701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/7/24/429f7fcd-1d22-4117-99fd-71e8042cc9ee.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-461-3863"
@@ -5262,7 +5126,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DM250103",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/2/8/20450be3-7c59-4924-be9d-e854cc2df951.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6404-5784"
@@ -5279,7 +5143,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC250501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/7/11/adf27d01-2f87-4483-bdef-9f147e2aeb91.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4647-2250"
@@ -5296,7 +5160,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD250101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/2/25/7d97e391-75a7-43af-a49f-06b4f9a3a2d8.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-7071"
@@ -5313,7 +5177,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241203",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/8/8/b14ccab5-0a09-4f4f-968c-29c29b9eeae8.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-877-2834"
@@ -5330,7 +5194,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JG250301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/25/0b064b1c-6a95-494b-9ec5-ed9e8d528dcd.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2231-7926"
@@ -5347,7 +5211,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS241201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/12/31/3341d5dc-985f-4e62-b32f-dd33b6a2f82d.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7775-0900"
@@ -5364,7 +5228,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241204",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/2/5/f3396b89-4732-43f7-b3ba-7d967a666a3b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1478"
@@ -5381,7 +5245,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB240902",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/1/31/bb4e6a70-4625-40e9-8218-94352ee01572.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-744-0819"
@@ -5398,7 +5262,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/1/2/209a5840-855c-480d-b20f-d42b1f5442bc.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1464"
@@ -5415,7 +5279,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GR250201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/2/24/58f5da27-4317-4ccd-91db-0a1ca434e172.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-8805-5678"
@@ -5432,7 +5296,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB240702",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/7/31/c72020da-1c29-4856-8fcc-2d9f2e36b059.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2241-0793"
@@ -5449,7 +5313,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC250202",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/10/c6f05bcb-370e-4313-8086-59a0c6279706.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4266-2427"
@@ -5466,7 +5330,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DM250304",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/12/9b38586e-c90b-4ca3-a1de-83955574df73.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2212-0833"
@@ -5483,7 +5347,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GR241001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/10/29/ee1a34e9-19bc-4bb1-b015-52e5fd6bf96c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2060-9909"
@@ -5500,7 +5364,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=KC240902",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/12/18d47eae-0df3-4ae5-8648-b291d1fe8d63.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-803-0272"
@@ -5517,7 +5381,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DM250102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/10/15/0708e3e2-c73f-452d-a7d4-6ed36094c2c7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-964-0691"
@@ -5534,7 +5398,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA241201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/8/21/f6088217-e4c8-4b32-9cac-e82feb2faa8b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-867-2856"
@@ -5551,7 +5415,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS240802",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/8/28/5d432175-7fd3-427d-acbe-13bf657e2e9f.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2698-2299"
@@ -5568,7 +5432,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB240903",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/10/19/0c548197-6b23-482b-a8f8-5fe7232861e7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-909-6482"
@@ -5585,7 +5449,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241008",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/3/6/6ca689c4-2cd7-45e9-a13c-27bc3e292408.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-849-9760"
@@ -5602,7 +5466,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GJ240902",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/10/23/bdc9ff62-34de-42a5-aea0-01512908f488.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6462-1235"
@@ -5619,7 +5483,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM250101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/9/18/82ba363c-8200-4536-af40-1dc93bf4c494.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-394-7323"
@@ -5636,7 +5500,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YS241201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/12/31/8b9b3928-4d41-4f06-8cb0-7b43d828d74b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6263-3322"
@@ -5653,7 +5517,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YS231001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2023/10/11/156656d5-11ca-4dcc-9229-82c4cbab21a9.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6367-3121"
@@ -5670,7 +5534,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC260601",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/7/0eaddc97-126a-4b0b-9753-93b769761c18.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2699-7992"
@@ -5687,7 +5551,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/10/1/415a0ce4-7261-488c-84f5-d6113bc0e4a9.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2039-8574"
@@ -5704,7 +5568,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GN240902",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/9/24/ad323bee-1025-48b4-8404-943867e3830b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-508-1700"
@@ -5721,7 +5585,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM241101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/11/27/7ccc8b1b-4b75-49db-967c-9720fae1a0b7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3217-6551"
@@ -5738,7 +5602,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC250603",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/6/26/ec01de40-4efd-48b7-a4d5-d77ab2434133.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7700-9293"
@@ -5755,7 +5619,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=KC240901",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/9/26/b86f72a9-97eb-4169-b7e1-ac8d948ec5b7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2169-2067"
@@ -5772,7 +5636,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241202",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/12/27/57706bfb-2270-4bed-b96a-5cfaac2fc9c9.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1466"
@@ -5789,7 +5653,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241203",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/12/31/ec8abda9-5e3b-46f4-b9a9-b99ab7da82c7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1463"
@@ -5806,7 +5670,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB240801",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/8/13/5b7b01ef-3366-4e8f-a082-546f2b80ba60.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2241-0796"
@@ -5823,7 +5687,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=EP250301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/8/5/5fc55d7d-8fbb-4db2-82ad-11b75d8ed0c1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2138-0597"
@@ -5840,7 +5704,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241006",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/11/7/24e6db7f-d54a-4bb5-9c6a-cd1442e202de.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1468"
@@ -5857,7 +5721,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YF241001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/12/01aeb498-bedb-492c-a7bb-a72e711d055d.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-833-6077"
@@ -5874,7 +5738,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS241101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/7/2/7818adf4-678f-402f-973a-8036a034f9e4.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2606-0877"
@@ -5891,7 +5755,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ241004",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/11/12/32663962-6afb-4a8f-8596-ec338ef2ad90.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1465"
@@ -5908,7 +5772,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP250301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/6/5/2e16fde9-610a-41a4-a50b-b2c0e8c96408.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4118-7014"
@@ -5925,7 +5789,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GJ240903",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/10/23/4f8cfee1-aa9f-407a-b9c1-56fe192fda6a.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6462-1239"
@@ -5942,7 +5806,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=NW240701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2024/7/15/db36ac79-7cd5-4e2f-9779-aab9011b905c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-973-1955"
@@ -5959,7 +5823,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP250401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/4/24/5f3b5094-f94b-4ab0-885b-c66c4ec3aab2.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7791-8335"
@@ -5976,7 +5840,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP250402",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/4/24/3fac8521-3c79-464d-94c0-f00c06bffb9f.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-415-3023"
@@ -5993,7 +5857,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GB251001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/11/7/0fbbefa8-e8ef-41bf-81e2-26327bbc3fa5.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-946-0191"
@@ -6010,7 +5874,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC251204",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/10/0fe82632-75f1-419f-aca7-eac50eb5bdaa.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6959-4015"
@@ -6027,7 +5891,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GN251201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/9/22/21e5d0d2-d559-450a-a9b3-cae547c21ca0.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-553-0625"
@@ -6044,7 +5908,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GD250601",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/9/10/00e3b76e-5d92-443b-a13e-7b56bfe31af1.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3425-9389"
@@ -6061,7 +5925,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ250901",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/9/24/cb7b445b-5b60-45c3-a88e-219c58fa06bc.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-831-7220"
@@ -6078,7 +5942,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM260101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/2/20/a0043f7e-832f-463e-9cd4-2231f536724f.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-396-1006"
@@ -6095,7 +5959,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YF260101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/30/8bc93ac9-1843-47f4-ba1b-1d264f0a6eae.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-780-6088"
@@ -6112,7 +5976,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR250401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/4/25/47217bd6-4e79-4787-b22a-e69466be41eb.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-437-1124"
@@ -6129,7 +5993,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC251003",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/10/28/a9d56193-c197-4649-877a-767010580b81.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2135-9166"
@@ -6146,7 +6010,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA251101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/9/10/56c2be09-8e20-4aa8-b529-b5afdacb114e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-867-2837"
@@ -6163,7 +6027,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP251101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/11/21/2567e326-5eef-4b5b-a36e-a242ef70a37e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-400-0272"
@@ -6180,7 +6044,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GA250401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/7/29/20cdaa29-46ca-42e4-b7dd-975a9d6e8ebb.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-875-2883"
@@ -6197,7 +6061,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DM250901",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/10/14/3f9c7efc-f23e-4ce1-9ab1-189c1bab7eda.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3390-4578"
@@ -6214,7 +6078,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=EP250601",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/1/39ef9599-43d9-4b67-b521-abb786950570.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2138-0652"
@@ -6231,7 +6095,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB251201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/24/f9d51107-22a7-470b-abfd-c02000ecadf1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2241-0779"
@@ -6248,7 +6112,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP251201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/1/22/aab1df4e-3976-48ad-a256-bf320e4c127b.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-323-0187"
@@ -6265,7 +6129,7 @@
       "pay": "무료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR251102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/2/13/18b37df9-7486-4f94-b04e-f23e8f6c6d97.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-432-1135"
@@ -6282,7 +6146,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP260201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/13/4fa2d4f1-d46f-4cd6-bc69-b9a119aea2c1.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-712-2455"
@@ -6299,7 +6163,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SC251201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/4/26/f3f55d22-9158-4838-9971-11efd8550b08.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-579-9340"
@@ -6316,7 +6180,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SM251101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/11/29/e998bc06-9524-40ad-9579-f34741380ff2.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3217-6551"
@@ -6333,7 +6197,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JG251201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/12/6/bb2c1ae7-9430-4d43-aa40-fd1704175260.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2264-2678"
@@ -6350,7 +6214,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR250504",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/2/5/c01bea29-99c5-4caa-af88-1ea719b191a7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3296-5281"
@@ -6367,7 +6231,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=KC260501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/5/28/70032b06-17b0-4191-b1ac-2c26a06009b3.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-8807-2441"
@@ -6384,7 +6248,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ251003",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/10/1/c92b010e-8031-4a1a-9260-18a015a4d929.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1480"
@@ -6401,7 +6265,7 @@
       "pay": "무료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR251101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/12/30/3145f366-a6a0-43ab-b11a-e3457c66af28.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-495-1470"
@@ -6418,7 +6282,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GR250505",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/25/c5b3b513-da45-4d33-81df-6082ac8d4fbf.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-8846-5678"
@@ -6435,7 +6299,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SB260302",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/24/753b6cb1-bb9b-44f3-9baa-c2df7d550a5e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2241-0758"
@@ -6452,7 +6316,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260205",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/4/2/1c967aec-9479-4a06-ae0e-d2fcf6ad552c.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1460"
@@ -6469,7 +6333,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=NW260302",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/20/020891e7-a980-437c-ad6d-fb3179bdc5b1.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-952-3446"
@@ -6486,7 +6350,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SP260102",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/6/5/76eed6b0-74ae-43b3-b809-af9e5238637e.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-4135-9720"
@@ -6503,7 +6367,7 @@
       "pay": "무료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JR260301",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/4/15/5bb8b592-6edb-4f34-ae2c-e8e634c8f2b7.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-436-3681"
@@ -6520,7 +6384,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=EP260501",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/6/12/96078e3f-22a0-486b-b2db-62244bcab413.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-388-0602"
@@ -6537,7 +6401,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB250401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/5/7/13a84e08-c41b-455d-aafa-02e8540292b8.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-955-3341"
@@ -6554,7 +6418,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP260701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/27/66c4bc6a-4dc7-4f80-af78-15e24f4e5585.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-711-1006"
@@ -6571,7 +6435,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260602",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/28/f6525222-615b-47bb-a070-829a84b70ab6.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3280-0124"
@@ -6588,7 +6452,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YC260201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/3/16/f6df446f-cc8b-4219-8c6f-280c43ad0903.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2135-8378"
@@ -6605,7 +6469,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/4/30/081dd7da-11e9-4c18-a49a-da911fed6b6a.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1481"
@@ -6622,7 +6486,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS260601",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/2/93e3ec5c-3ef2-48f0-b3d4-cb2f004416b6.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-3661-9990"
@@ -6639,7 +6503,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB241101",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2025/5/15/988d7db5-851c-410f-8a64-822de7966eb2.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-998-0708"
@@ -6656,7 +6520,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=JN260701",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/7/8/30291ebe-e9bd-45eb-8416-d37b98d9b90c.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-762-4031"
@@ -6673,7 +6537,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GS260401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/4/16/f493a7be-7cbd-4824-b833-23dcf4843b41.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2658-7772"
@@ -6690,7 +6554,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260201",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/2/13/58f7acf4-7605-466a-a168-00a0455bdc63.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-583-4569"
@@ -6707,7 +6571,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=YS260401",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/5/16/967fe0c3-3e70-46a1-bfa1-d334f66c97e8.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-6272-1003"
@@ -6724,7 +6588,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=EP260502",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/6/11/12cfe2b1-11a0-4229-b9f8-0cd3bb96ddf8.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-388-0602"
@@ -6741,7 +6605,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=EP260503",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/6/11/941880d6-d912-406b-be51-083518d7b57e.jpeg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-388-0602"
@@ -6758,7 +6622,7 @@
       "pay": "무료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DB260801",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/10/8/10fc9ca6-0f3e-4bfa-ab06-bda732054b76.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-990-0220"
@@ -6775,7 +6639,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP260705",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/12/1/70746575-2beb-4f17-ab19-3d3f260ddba1.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-712-3525"
@@ -6792,7 +6656,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=MP260706",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/8/13/979f2417-9d0f-49f8-83bc-01680307e216.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-336-5001"
@@ -6809,7 +6673,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=DJ260901",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/11/24/03ec79c6-4d34-4ccf-bc8f-024778a11c2f.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "070-7163-1483"
@@ -6826,7 +6690,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=GR261001",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/10/16/15725342-ba3a-444a-aaeb-4aa472a5b7e9.png",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-2617-8009"
@@ -6843,7 +6707,7 @@
       "pay": "유료",
       "url": "https://umppa.seoul.go.kr/icare/user/kidsCafeResve/BD_selectKidsCafeResveCal.do?q_fcltyId=SC260801",
       "image": "https://umppa.seoul.go.kr/icare/upload/fcltyInfoManage/2026/9/2/852d10da-9b0c-4e46-bcda-a895ac09ce91.jpg",
-      "applicationStart": "2026-12-08",
+      "applicationStart": "2026-12-09",
       "applicationEnd": "2026-12-21",
       "service": "culture",
       "phone": "02-585-0272"
@@ -6898,6 +6762,23 @@
       "applicationEnd": "2027-04-30",
       "service": "sport",
       "phone": ""
+    },
+    {
+      "svcId": "S261116100813630761",
+      "title": "(구로구민 우선접수)구로스마트라운지 스크린파크골프체험",
+      "status": "접수중",
+      "maxClass": "체육시설",
+      "minClass": "파크골프장",
+      "place": "구로스마트라운지",
+      "area": "구로구",
+      "target": "제한없음(구로구민 )",
+      "pay": "무료",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261116100813630761",
+      "image": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17947916396756V90CLWUK6H6VVV8D356KRRFP",
+      "applicationStart": "2026-11-20",
+      "applicationEnd": "2026-12-31",
+      "service": "sport",
+      "phone": "02-2620-7099"
     },
     {
       "svcId": "S260702141111674459",

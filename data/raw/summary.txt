@@ -1,7 +1,7 @@
-collectedAt=2026-12-08T18:51:27+09:00
+collectedAt=2026-12-09T18:41:27+09:00
 base=http://apis.data.go.kr/B551011/KorService2
 strategy=ldong_code
 mode=ldong_code_partition
 festivals_counts={'seoul': 190, 'busan': 70, 'daegu': 18, 'incheon': 26, 'gwangju': 18, 'daejeon': 18, 'ulsan': 18, 'sejong': 7, 'suwon': 19, 'seongnam': 1, 'goyang': 9, 'yongin': 4, 'bucheon': 1, 'hwaseong': 5, 'gapyeong': 4, 'paju': 10, 'changwon': 5, 'chuncheon': 7, 'gangneung': 16, 'sokcho': 4, 'chungju': 1, 'danyang': 2, 'gongju': 5, 'buyeo': 5, 'jeonju': 17, 'gunsan': 4, 'yeosu': 8, 'suncheon': 3, 'gyeongju': 7, 'andong': 9, 'tongyeong': 4, 'geoje': 5, 'jeju': 17, 'seogwipo': 10}
-discover_counts={'seoul': 2083, 'busan': 1145, 'daegu': 1080, 'incheon': 1326, 'gwangju': 423, 'daejeon': 747, 'ulsan': 647, 'sejong': 193, 'suwon': 170, 'seongnam': 95, 'goyang': 141, 'yongin': 217, 'bucheon': 71, 'hwaseong': 124, 'gapyeong': 241, 'paju': 183, 'changwon': 310, 'chuncheon': 270, 'gangneung': 443, 'sokcho': 128, 'chungju': 244, 'danyang': 142, 'gongju': 172, 'buyeo': 183, 'jeonju': 282, 'gunsan': 236, 'yeosu': 237, 'suncheon': 124, 'gyeongju': 403, 'andong': 175, 'tongyeong': 155, 'geoje': 246, 'jeju': 841, 'seogwipo': 549}
+discover_counts={'seoul': 2082, 'busan': 1145, 'daegu': 1080, 'incheon': 1326, 'gwangju': 422, 'daejeon': 747, 'ulsan': 647, 'sejong': 193, 'suwon': 170, 'seongnam': 95, 'goyang': 141, 'yongin': 217, 'bucheon': 71, 'hwaseong': 124, 'gapyeong': 242, 'paju': 183, 'changwon': 310, 'chuncheon': 270, 'gangneung': 443, 'sokcho': 128, 'chungju': 244, 'danyang': 143, 'gongju': 172, 'buyeo': 183, 'jeonju': 282, 'gunsan': 236, 'yeosu': 237, 'suncheon': 124, 'gyeongju': 402, 'andong': 175, 'tongyeong': 155, 'geoje': 246, 'jeju': 841, 'seogwipo': 549}
 homepages=28
