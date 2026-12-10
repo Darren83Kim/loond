@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-09T18:41:27+09:00",
+  "collectedAt": "2026-12-10T22:00:33+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,71 +14,71 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 83,
-          "totalCount": 883
+          "got": 85,
+          "totalCount": 885
         }
       ],
-      "count": 883,
-      "totalCount": 883
+      "count": 885,
+      "totalCount": 885
     }
   ],
   "counts": {
-    "seoul": 190,
+    "seoul": 191,
     "busan": 70,
     "daegu": 18,
     "incheon": 26,
@@ -113,7 +113,7 @@
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 336,
+  "dropped": 337,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -1912,6 +1912,37 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV01",
         "lclsSystm3": "EV010400",
+        "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "서울특별시 중구 태평로1가",
+        "addr2": "1 청계천(청계광장 ~ 삼일교)",
+        "zipcode": "04520",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "1095732",
+        "contenttypeid": "15",
+        "createdtime": "20100917185413",
+        "eventstartdate": "20261211",
+        "eventenddate": "20270131",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "126.9776330000",
+        "mapy": "37.5692040000",
+        "mlevel": "6",
+        "modifiedtime": "20261210090633",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "02-3788-8168",
+        "title": "서울빛초롱축제",
+        "lDongRegnCd": "11",
+        "lDongSignguCd": "140",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
         "progresstype": "선택안함",
         "festivaltype": ""
       },
