@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T22:42:56+09:00",
+  "collectedAt": "2026-12-12T22:42:01+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 883
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 85,
-          "totalCount": 885
+          "got": 83,
+          "totalCount": 883
         }
       ],
-      "count": 885,
-      "totalCount": 885
+      "count": 883,
+      "totalCount": 883
     }
   ],
   "counts": {
@@ -102,7 +102,7 @@
     "danyang": 2,
     "gongju": 5,
     "buyeo": 5,
-    "jeonju": 17,
+    "jeonju": 18,
     "gunsan": 4,
     "yeosu": 8,
     "suncheon": 3,
@@ -113,7 +113,7 @@
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 337,
+  "dropped": 334,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -4627,10 +4627,10 @@
         "firstimage": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image2_1.jpg",
         "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/90/4054090_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
-        "mapx": "127.057734484281",
-        "mapy": "37.5158257049833",
+        "mapx": "127.0577344843",
+        "mapy": "37.5158257050",
         "mlevel": "6",
-        "modifiedtime": "20260330113621",
+        "modifiedtime": "20261211112207",
         "areacode": "",
         "sigungucode": "",
         "tel": "010-8441-2371",
@@ -6149,7 +6149,7 @@
         "mapx": "127.0095547691",
         "mapy": "37.5660539726",
         "mlevel": "6",
-        "modifiedtime": "20260624135810",
+        "modifiedtime": "20261211111213",
         "areacode": "",
         "sigungucode": "",
         "tel": "010-4812-8679",
@@ -7267,7 +7267,7 @@
         "mapx": "129.1354937071",
         "mapy": "35.1687048508",
         "mlevel": "6",
-        "modifiedtime": "20260714151850",
+        "modifiedtime": "20261211111718",
         "areacode": "",
         "sigungucode": "",
         "tel": "070-8855-5058",
@@ -7763,7 +7763,7 @@
         "mapx": "129.1185199367",
         "mapy": "35.1537727886",
         "mlevel": "6",
-        "modifiedtime": "20261202151829",
+        "modifiedtime": "20261211140257",
         "areacode": "",
         "sigungucode": "",
         "tel": "051-987-1924",
@@ -8478,7 +8478,7 @@
         "mapx": "128.5769703970",
         "mapy": "35.8312933337",
         "mlevel": "6",
-        "modifiedtime": "20260818134954",
+        "modifiedtime": "20261211111505",
         "areacode": "",
         "sigungucode": "",
         "tel": "053-664-3118",
@@ -8912,11 +8912,11 @@
         "mapx": "128.4649553312",
         "mapy": "35.8412414475",
         "mlevel": "6",
-        "modifiedtime": "20260713094304",
+        "modifiedtime": "20261211112304",
         "areacode": "",
         "sigungucode": "",
         "tel": "053-668-4245",
-        "title": "2026 달성 대구현대미술제  Movement: Flow-Ringer-Flux",
+        "title": "2026 달성 대구현대미술제  Movement: Flow-Linger-Flux",
         "lDongRegnCd": "27",
         "lDongSignguCd": "710",
         "lclsSystm1": "EV",
@@ -11551,13 +11551,13 @@
         "createdtime": "20131005014843",
         "eventstartdate": "20261009",
         "eventenddate": "20261011",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/3553216_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/16/3553216_image3_1.jpg",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/18/4257218_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/18/4257218_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "127.2701840594",
         "mapy": "36.4989534530",
         "mlevel": "6",
-        "modifiedtime": "20261006163828",
+        "modifiedtime": "20261211101623",
         "areacode": "",
         "sigungucode": "",
         "tel": "044-850-0593",
@@ -13592,7 +13592,7 @@
         "mapx": "127.7003000000",
         "mapy": "37.8726000000",
         "mlevel": "6",
-        "modifiedtime": "20260917183848",
+        "modifiedtime": "20261211113829",
         "areacode": "",
         "sigungucode": "",
         "tel": "033-250-4108",
@@ -15105,6 +15105,37 @@
         "lclsSystm2": "EV01",
         "lclsSystm3": "EV010300",
         "progresstype": "",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동)",
+        "addr2": "전주시청 앞 노송광장",
+        "zipcode": "54994",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "2642299",
+        "contenttypeid": "15",
+        "createdtime": "20191225023647",
+        "eventstartdate": "20261231",
+        "eventenddate": "20270101",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "127.1480436894",
+        "mapy": "35.8240945439",
+        "mlevel": "6",
+        "modifiedtime": "20261211112055",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "063-281-2682",
+        "title": "전주제야축제",
+        "lDongRegnCd": "52",
+        "lDongSignguCd": "111",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
+        "progresstype": "선택안함",
         "festivaltype": ""
       },
       {
@@ -17282,7 +17313,7 @@
         "mapx": "126.4207718907",
         "mapy": "33.2440353493",
         "mlevel": "6",
-        "modifiedtime": "20260716102956",
+        "modifiedtime": "20261211110819",
         "areacode": "",
         "sigungucode": "",
         "tel": "064-722-7915",
