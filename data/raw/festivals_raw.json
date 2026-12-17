@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-13T20:42:47+09:00",
+  "collectedAt": "2026-12-17T13:41:00+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 883
+          "totalCount": 885
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 83,
-          "totalCount": 883
+          "got": 85,
+          "totalCount": 885
         }
       ],
-      "count": 883,
-      "totalCount": 883
+      "count": 885,
+      "totalCount": 885
     }
   ],
   "counts": {
@@ -82,7 +82,7 @@
     "busan": 70,
     "daegu": 18,
     "incheon": 26,
-    "gwangju": 18,
+    "gwangju": 19,
     "daejeon": 18,
     "ulsan": 17,
     "sejong": 7,
@@ -102,7 +102,7 @@
     "danyang": 2,
     "gongju": 5,
     "buyeo": 5,
-    "jeonju": 18,
+    "jeonju": 19,
     "gunsan": 4,
     "yeosu": 8,
     "suncheon": 3,
@@ -5343,7 +5343,7 @@
         "mapx": "127.0719120293",
         "mapy": "37.4956786590",
         "mlevel": "",
-        "modifiedtime": "20261207091409",
+        "modifiedtime": "20261216105656",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2231-3694",
@@ -7763,7 +7763,7 @@
         "mapx": "129.1185199367",
         "mapy": "35.1537727886",
         "mlevel": "6",
-        "modifiedtime": "20261211140257",
+        "modifiedtime": "20261214162702",
         "areacode": "",
         "sigungucode": "",
         "tel": "051-987-1924",
@@ -10353,6 +10353,37 @@
         "lclsSystm2": "EV03",
         "lclsSystm3": "EV030100",
         "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "전남광주통합특별시 동구 문화전당로 38 (광산동)",
+        "addr2": "국립아시아문화전당 아시아 문화광장",
+        "zipcode": "61485",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "4271041",
+        "contenttypeid": "15",
+        "createdtime": "20261215113755",
+        "eventstartdate": "20261218",
+        "eventenddate": "20261227",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image3_1.png",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "126.9200314350",
+        "mapy": "35.1470573042",
+        "mlevel": "",
+        "modifiedtime": "20261216113014",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "1899-5566",
+        "title": "ACC 윈터 페스타",
+        "lDongRegnCd": "12",
+        "lDongSignguCd": "210",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
+        "progresstype": "",
         "festivaltype": ""
       },
       {
@@ -13241,13 +13272,13 @@
         "createdtime": "20250425142342",
         "eventstartdate": "20260314",
         "eventenddate": "20261226",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "126.6946859929",
         "mapy": "37.7832839326",
         "mlevel": "6",
-        "modifiedtime": "20261204100838",
+        "modifiedtime": "20261215175452",
         "areacode": "",
         "sigungucode": "",
         "tel": "031-870-9110",
@@ -15321,6 +15352,37 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV03",
         "lclsSystm3": "EV030100",
+        "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "전북특별자치도 전주시 완산구 전라감영4길 13-7 (중앙동2가)",
+        "addr2": "",
+        "zipcode": "55038",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "4275371",
+        "contenttypeid": "15",
+        "createdtime": "20261216173225",
+        "eventstartdate": "20261219",
+        "eventenddate": "20261219",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/73/4275373_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/73/4275373_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "127.1443253776",
+        "mapy": "35.8162691903",
+        "mlevel": "",
+        "modifiedtime": "20261216180952",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "070-4571-7287",
+        "title": "K-MASK ON : 시크릿 랑데뷰 in 전주",
+        "lDongRegnCd": "52",
+        "lDongSignguCd": "111",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV03",
+        "lclsSystm3": "EV030400",
         "progresstype": "선택안함",
         "festivaltype": ""
       }
