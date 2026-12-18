@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../ads/interstitial_ad_manager.dart';
-import '../analytics/analytics_stub.dart';
+import '../analytics/analytics_service.dart';
 import '../data/bookmark_store.dart';
 import '../data/opportunity_repository.dart';
 import '../data/region_store.dart';
@@ -127,7 +127,7 @@ class _MainShellState extends State<MainShell> {
   }
 
   Future<void> _openDetail(Opportunity item) async {
-    AnalyticsStub.opportunityOpen(item.id);
+    AnalyticsService.logItemOpen(itemId: item.id, itemType: item.type.wire);
     await Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => DetailScreen(
@@ -154,9 +154,18 @@ class _MainShellState extends State<MainShell> {
       ),
     );
     if (selected == null || !mounted) return;
+    AnalyticsService.logRegionSelect(regionId: selected.id, source: 'switch');
     await widget.regionStore.setSelectedRegionId(selected.id);
     widget.onRegionChanged(selected);
   }
+
+  static const _tabNames = ['home', 'discover', 'my_chance', 'more'];
+  static const _quickCategoryNames = [
+    'apply',
+    'enjoy',
+    'discover',
+    'my_chance',
+  ];
 
   void _onQuickCategory(
     int categoryIndex, {
@@ -164,6 +173,11 @@ class _MainShellState extends State<MainShell> {
     required List<Opportunity> enjoy,
     required bool regionReady,
   }) {
+    if (categoryIndex >= 0 && categoryIndex < _quickCategoryNames.length) {
+      AnalyticsService.logQuickCategoryOpen(
+        category: _quickCategoryNames[categoryIndex],
+      );
+    }
     switch (categoryIndex) {
       case 0:
         Navigator.of(context).push(
@@ -212,7 +226,12 @@ class _MainShellState extends State<MainShell> {
       body: _buildBody(),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tabIndex,
-        onDestinationSelected: (i) => setState(() => _tabIndex = i),
+        onDestinationSelected: (i) {
+          if (i != _tabIndex) {
+            AnalyticsService.logTabView(tab: _tabNames[i]);
+          }
+          setState(() => _tabIndex = i);
+        },
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.home_outlined),

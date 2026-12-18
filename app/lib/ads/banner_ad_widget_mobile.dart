@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-import '../analytics/analytics_stub.dart';
+import '../analytics/analytics_service.dart';
 import '../theme/app_theme.dart';
 import 'ad_config.dart';
 import 'ads_consent.dart';
@@ -78,7 +78,8 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
             _banner = loaded;
             _loaded = true;
           });
-          AnalyticsStub.adImpression('banner', AdConfig.bannerAdUnitId);
+          AnalyticsService.logAdShown(
+              format: 'banner', adUnitId: AdConfig.bannerAdUnitId);
         },
         onAdFailedToLoad: (ad, error) {
           ad.dispose();
