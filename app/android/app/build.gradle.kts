@@ -82,6 +82,13 @@ flutter {
     source = "../.."
 }
 
+// google-services.json is intentionally untracked (public repo). Firebase is
+// configured only when the file is present locally; CI/tests without it still
+// build, and AnalyticsService no-ops at runtime when Firebase can't initialize.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
 // Flutter creates the profile build type in its own afterEvaluate. Set the
 // production app id after that so profile does not inherit the debug sample id.
 afterEvaluate {

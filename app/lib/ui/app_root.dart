@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../analytics/analytics_service.dart';
 import '../data/home_audience_store.dart';
 import '../data/region_store.dart';
 import '../models/opportunity.dart';
@@ -66,6 +67,10 @@ class _AppRootState extends State<AppRoot> {
   }
 
   Future<void> _onRegionSelected(Region region) async {
+    AnalyticsService.logRegionSelect(
+      regionId: region.id,
+      source: 'onboarding',
+    );
     await _store.setSelectedRegionId(region.id);
     final savedMode = await _audience.hasSavedMode();
     if (!mounted) return;
@@ -76,6 +81,7 @@ class _AppRootState extends State<AppRoot> {
   }
 
   Future<void> _onModeSelected(HomeAudienceMode mode) async {
+    AnalyticsService.logOnboardingComplete(audienceMode: mode.wire);
     await _audience.setMode(mode);
     if (!mounted) return;
     setState(() => _gate = _Gate.home);

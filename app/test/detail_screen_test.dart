@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:loond/ads/banner_ad_widget.dart';
+import 'package:loond/analytics/analytics_service.dart';
 import 'package:loond/data/bookmark_store.dart';
 import 'package:loond/models/opportunity.dart';
 import 'package:loond/ui/detail_screen.dart';
@@ -122,5 +123,34 @@ void main() {
     expect(find.byTooltip('공유하기'), findsOneWidget);
     expect(find.widgetWithText(OutlinedButton, '공유하기'), findsNothing);
     expect(find.text('공식 원문 보기'), findsOneWidget);
+  });
+
+  testWidgets('bookmark toggle logs bookmark_toggle analytics event',
+      (tester) async {
+    final events = <(String, Map<String, Object>?)>[];
+    AnalyticsService.debugEventSink =
+        (name, params) => events.add((name, params));
+    addTearDown(AnalyticsService.resetForTest);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: DetailScreen(
+          item: _item(),
+          bookmarkStore: BookmarkStore(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byTooltip('북마크'));
+    await tester.pump();
+
+    expect(events, hasLength(1));
+    expect(events.single.$1, 'bookmark_toggle');
+    expect(events.single.$2, {
+      'item_id': 'detail-1',
+      'item_type': 'DISCOVER',
+      'bookmarked': 1,
+    });
   });
 }

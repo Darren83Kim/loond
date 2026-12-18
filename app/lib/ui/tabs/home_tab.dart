@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../analytics/analytics_service.dart';
 import '../../data/home_audience_store.dart';
 import '../../util/traveler_apply_filter.dart';
 import '../../models/opportunity.dart';
@@ -69,6 +70,7 @@ class _HomeTabState extends State<HomeTab> {
 
   Future<void> _setMode(HomeAudienceMode mode) async {
     if (_mode == mode) return;
+    AnalyticsService.logAudienceModeChange(mode: mode.wire);
     setState(() => _mode = mode);
     await _store.setMode(mode);
   }

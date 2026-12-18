@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-import '../analytics/analytics_stub.dart';
+import '../analytics/analytics_service.dart';
 import '../theme/app_theme.dart';
 import 'ad_config.dart';
 import 'ads_consent.dart';
@@ -64,7 +64,8 @@ class _NativeAdCardState extends State<NativeAdCard> {
             _ad = ad as NativeAd;
             _loaded = true;
           });
-          AnalyticsStub.adImpression('native', AdConfig.nativeAdUnitId);
+          AnalyticsService.logAdShown(
+              format: 'native', adUnitId: AdConfig.nativeAdUnitId);
         },
         onAdFailedToLoad: (ad, error) {
           ad.dispose();
