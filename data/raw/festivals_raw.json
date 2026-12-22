@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-17T13:41:00+09:00",
+  "collectedAt": "2026-12-22T14:35:21+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,72 +14,72 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 885
+          "totalCount": 886
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 85,
-          "totalCount": 885
+          "got": 86,
+          "totalCount": 886
         }
       ],
-      "count": 885,
-      "totalCount": 885
+      "count": 886,
+      "totalCount": 886
     }
   ],
   "counts": {
     "seoul": 192,
-    "busan": 70,
+    "busan": 69,
     "daegu": 18,
     "incheon": 26,
     "gwangju": 19,
@@ -104,7 +104,7 @@
     "buyeo": 5,
     "jeonju": 19,
     "gunsan": 4,
-    "yeosu": 8,
+    "yeosu": 9,
     "suncheon": 3,
     "gyeongju": 7,
     "andong": 9,
@@ -113,7 +113,7 @@
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 334,
+  "dropped": 335,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -283,7 +283,7 @@
       "국가유산 미디어아트 여수 진남관",
       "여수거북선축제",
       "여수밤바다 불꽃축제",
-      "제22회 대한민국청소년박람회"
+      "여수향일암일출제"
     ],
     "suncheon": [
       "르무통 산책회 in 순천",
@@ -6265,19 +6265,19 @@
         "contentid": "4127713",
         "contenttypeid": "15",
         "createdtime": "20261016092411",
-        "eventstartdate": "20261016",
-        "eventenddate": "20261206",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image3_1.jpg",
+        "eventstartdate": "20261218",
+        "eventenddate": "20270214",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/92/4279092_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "127.0032561826",
         "mapy": "37.5805022888",
         "mlevel": "",
-        "modifiedtime": "20261016092505",
+        "modifiedtime": "20261218155116",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-760-4850",
-        "title": "《소장품, 시대의 장면들》",
+        "title": "《2026 ARKO LEAP》",
         "lDongRegnCd": "11",
         "lDongSignguCd": "110",
         "lclsSystm1": "EV",
@@ -7742,37 +7742,6 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV03",
         "lclsSystm3": "EV030400",
-        "progresstype": "선택안함",
-        "festivaltype": ""
-      },
-      {
-        "addr1": "부산광역시 수영구 광안해변로 219 (광안동)",
-        "addr2": "광안리해수욕장 일원",
-        "zipcode": "48303",
-        "cat1": "",
-        "cat2": "",
-        "cat3": "",
-        "contentid": "2702333",
-        "contenttypeid": "15",
-        "createdtime": "20201230010308",
-        "eventstartdate": "20261231",
-        "eventenddate": "20270101",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image2_1.png",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/90/4184190_image3_1.png",
-        "cpyrhtDivCd": "Type3",
-        "mapx": "129.1185199367",
-        "mapy": "35.1537727886",
-        "mlevel": "6",
-        "modifiedtime": "20261214162702",
-        "areacode": "",
-        "sigungucode": "",
-        "tel": "051-987-1924",
-        "title": "카운트다운 부산",
-        "lDongRegnCd": "26",
-        "lDongSignguCd": "500",
-        "lclsSystm1": "EV",
-        "lclsSystm2": "EV01",
-        "lclsSystm3": "EV010600",
         "progresstype": "선택안함",
         "festivaltype": ""
       },
@@ -12179,7 +12148,7 @@
         "mapx": "126.9811749103",
         "mapy": "37.2665289945",
         "mlevel": "6",
-        "modifiedtime": "20261111084802",
+        "modifiedtime": "20261218165820",
         "areacode": "",
         "sigungucode": "",
         "tel": "070-4681-0675",
@@ -12547,19 +12516,19 @@
         "contentid": "3352452",
         "contenttypeid": "15",
         "createdtime": "20240823091401",
-        "eventstartdate": "20261212",
-        "eventenddate": "20261213",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image3_1.jpg",
+        "eventstartdate": "20270109",
+        "eventenddate": "20270110",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "126.7458028497",
         "mapy": "37.6689334781",
         "mlevel": "6",
-        "modifiedtime": "20261130145231",
+        "modifiedtime": "20261218153347",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-6010-9536",
-        "title": "코믹월드 WINTER 2026",
+        "title": "코믹월드 341 일산",
         "lDongRegnCd": "41",
         "lDongSignguCd": "287",
         "lclsSystm1": "EV",
@@ -15635,6 +15604,37 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV01",
         "lclsSystm3": "EV010600",
+        "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "전남광주통합특별시 여수시 돌산읍 향일암로 60",
+        "addr2": "향일암 일출공원 및 대한불교조계종 향일암 일원",
+        "zipcode": "59778",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "661446",
+        "contenttypeid": "15",
+        "createdtime": "20081204001133",
+        "eventstartdate": "20261231",
+        "eventenddate": "20270101",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "127.8029798352",
+        "mapy": "34.5938008331",
+        "mlevel": "6",
+        "modifiedtime": "20261218111850",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "061-659-4743",
+        "title": "여수향일암일출제",
+        "lDongRegnCd": "12",
+        "lDongSignguCd": "130",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
         "progresstype": "선택안함",
         "festivaltype": ""
       },
