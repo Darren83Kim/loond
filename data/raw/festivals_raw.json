@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T14:35:21+09:00",
+  "collectedAt": "2026-12-23T13:49:02+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 886
+          "totalCount": 887
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 86,
-          "totalCount": 886
+          "got": 87,
+          "totalCount": 887
         }
       ],
-      "count": 886,
-      "totalCount": 886
+      "count": 887,
+      "totalCount": 887
     }
   ],
   "counts": {
@@ -109,7 +109,7 @@
     "gyeongju": 7,
     "andong": 9,
     "tongyeong": 4,
-    "geoje": 5,
+    "geoje": 6,
     "jeju": 17,
     "seogwipo": 10
   },
@@ -311,7 +311,7 @@
       "통영한산대첩축제"
     ],
     "geoje": [
-      "거제 K-푸드로드 92데이",
+      "거제 K-푸드로드 92데이 - 삶겹로드",
       "거제 옥포대첩 축제",
       "거제맥주축제",
       "거제여름해양축제",
@@ -16495,19 +16495,19 @@
         "contentid": "4179229",
         "contenttypeid": "15",
         "createdtime": "20261127135303",
-        "eventstartdate": "20261127",
-        "eventenddate": "20261129",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image2_1.png",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/39/4179239_image3_1.png",
+        "eventstartdate": "20261223",
+        "eventenddate": "20261228",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/75/4288675_image3_1.jpg",
         "cpyrhtDivCd": "Type3",
         "mapx": "128.6953285292",
         "mapy": "34.8907759762",
         "mlevel": "",
-        "modifiedtime": "20261127135536",
+        "modifiedtime": "20261222100330",
         "areacode": "",
         "sigungucode": "",
         "tel": "0507-1312-9577",
-        "title": "거제 K-푸드로드 92데이",
+        "title": "거제 K-푸드로드 92데이 - 삶겹로드",
         "lDongRegnCd": "48",
         "lDongSignguCd": "310",
         "lclsSystm1": "EV",
@@ -16637,6 +16637,37 @@
         "lclsSystm1": "EV",
         "lclsSystm2": "EV03",
         "lclsSystm3": "EV030400",
+        "progresstype": "선택안함",
+        "festivaltype": ""
+      },
+      {
+        "addr1": "경상남도 거제시 장승포동 685-3",
+        "addr2": "흥남철수기념공원&장승포항 수변공원",
+        "zipcode": "53320",
+        "cat1": "",
+        "cat2": "",
+        "cat3": "",
+        "contentid": "2640223",
+        "contenttypeid": "15",
+        "createdtime": "20191211224618",
+        "eventstartdate": "20261225",
+        "eventenddate": "20261225",
+        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image2_1.jpg",
+        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/25/4288625_image3_1.jpg",
+        "cpyrhtDivCd": "Type3",
+        "mapx": "128.7259099212",
+        "mapy": "34.8669656918",
+        "mlevel": "6",
+        "modifiedtime": "20261222094027",
+        "areacode": "",
+        "sigungucode": "",
+        "tel": "055-639-8193",
+        "title": "「거제, 크리스마스의 기적」메러디스 빅토리호 입항식 행사",
+        "lDongRegnCd": "48",
+        "lDongSignguCd": "310",
+        "lclsSystm1": "EV",
+        "lclsSystm2": "EV01",
+        "lclsSystm3": "EV010200",
         "progresstype": "선택안함",
         "festivaltype": ""
       }
