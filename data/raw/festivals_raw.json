@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-23T13:49:02+09:00",
+  "collectedAt": "2026-12-24T13:54:05+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 887
+          "totalCount": 889
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 87,
-          "totalCount": 887
+          "got": 89,
+          "totalCount": 889
         }
       ],
-      "count": 887,
-      "totalCount": 887
+      "count": 889,
+      "totalCount": 889
     }
   ],
   "counts": {
@@ -113,7 +113,7 @@
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 335,
+  "dropped": 337,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -786,7 +786,7 @@
         "mapx": "127.1012457289",
         "mapy": "37.5518970832",
         "mlevel": "6",
-        "modifiedtime": "20261210110140",
+        "modifiedtime": "20261223143904",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-450-7596",
