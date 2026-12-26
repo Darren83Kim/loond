@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-import '../analytics/analytics_stub.dart';
+import '../analytics/analytics_service.dart';
 import 'ad_config.dart';
 import 'ads_consent.dart';
 
@@ -54,9 +54,9 @@ class InterstitialAdManager {
               _ad = null;
             },
             onAdShowedFullScreenContent: (ad) {
-              AnalyticsStub.adImpression(
-                'interstitial',
-                AdConfig.interstitialAdUnitId,
+              AnalyticsService.logAdShown(
+                format: 'interstitial',
+                adUnitId: AdConfig.interstitialAdUnitId,
               );
             },
           );

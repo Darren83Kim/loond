@@ -32,6 +32,7 @@ venv/
 **/.kotlin/
 
 # Secrets / local
+**/google-services.json
 .env
 .env.*
 *.pem

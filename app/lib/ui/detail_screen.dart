@@ -3,7 +3,7 @@ import 'package:intl/intl.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../ads/banner_ad_widget.dart';
-import '../analytics/analytics_stub.dart';
+import '../analytics/analytics_service.dart';
 import '../data/bookmark_store.dart';
 import '../models/opportunity.dart';
 import '../theme/app_theme.dart';
@@ -51,6 +51,11 @@ class _DetailScreenState extends State<DetailScreen> {
 
   Future<void> _toggleBookmark() async {
     final on = await _bookmarks.toggle(item.id);
+    AnalyticsService.logBookmarkToggle(
+      itemId: item.id,
+      itemType: item.type.wire,
+      bookmarked: on,
+    );
     if (!mounted) return;
     setState(() => _bookmarked = on);
     final messenger = ScaffoldMessenger.of(context);
@@ -68,6 +73,7 @@ class _DetailScreenState extends State<DetailScreen> {
       item.type == OpportunityType.discover;
 
   Future<void> _share() async {
+    AnalyticsService.logItemShare(itemId: item.id, itemType: item.type.wire);
     await SharePlus.instance.share(
       ShareParams(text: opportunityShareText(item)),
     );
@@ -93,7 +99,11 @@ class _DetailScreenState extends State<DetailScreen> {
       );
       return;
     }
-    AnalyticsStub.outboundClick(item.id, url);
+    AnalyticsService.logOutboundClick(
+      itemId: item.id,
+      itemType: item.type.wire,
+      sourceHost: uri.host,
+    );
     final ok = await openOutboundUrl(uri);
     if (!ok && context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
