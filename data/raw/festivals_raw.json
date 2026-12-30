@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T13:49:09+09:00",
+  "collectedAt": "2026-12-30T13:57:30+09:00",
   "base": "http://apis.data.go.kr/B551011/KorService2",
   "strategy": "ldong_code",
   "mode": "ldong_code_partition",
@@ -14,67 +14,67 @@
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 2,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 3,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 4,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 5,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 6,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 7,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 8,
           "ok": true,
           "msg": "OK",
           "got": 100,
-          "totalCount": 890
+          "totalCount": 888
         },
         {
           "page": 9,
           "ok": true,
           "msg": "OK",
-          "got": 90,
-          "totalCount": 890
+          "got": 88,
+          "totalCount": 888
         }
       ],
-      "count": 890,
-      "totalCount": 890
+      "count": 888,
+      "totalCount": 888
     }
   ],
   "counts": {
@@ -109,11 +109,11 @@
     "gyeongju": 7,
     "andong": 9,
     "tongyeong": 4,
-    "geoje": 7,
+    "geoje": 6,
     "jeju": 17,
     "seogwipo": 10
   },
-  "dropped": 336,
+  "dropped": 335,
   "by_region_titles": {
     "seoul": [
       "가락 옥토버페스트",
@@ -313,9 +313,9 @@
     "geoje": [
       "거제 K-푸드로드 92데이 - 삶겹로드",
       "거제 옥포대첩 축제",
-      "거제맥주축제",
       "거제여름해양축제",
-      "장승포 신년해맞이 행사"
+      "장승포 신년해맞이 행사",
+      "2026 오션빌리지"
     ],
     "jeju": [
       "골체오름 벚꽃축제",
@@ -1871,7 +1871,7 @@
         "mapx": "127.0108903555",
         "mapy": "37.5680445877",
         "mlevel": "6",
-        "modifiedtime": "20261204141042",
+        "modifiedtime": "20261229112630",
         "areacode": "",
         "sigungucode": "",
         "tel": "02-2153-0000",
@@ -14121,7 +14121,7 @@
         "mapx": "128.9067457491",
         "mapy": "37.8052239456",
         "mlevel": "6",
-        "modifiedtime": "20261210093052",
+        "modifiedtime": "20261229101305",
         "areacode": "",
         "sigungucode": "",
         "tel": "033-640-5130",
@@ -15156,7 +15156,7 @@
         "mapx": "127.1480436894",
         "mapy": "35.8240945439",
         "mlevel": "6",
-        "modifiedtime": "20261211112055",
+        "modifiedtime": "20261229104032",
         "areacode": "",
         "sigungucode": "",
         "tel": "063-281-2682",
@@ -16570,37 +16570,6 @@
         "sigungucode": "",
         "tel": "055-639-3393",
         "title": "거제 옥포대첩 축제",
-        "lDongRegnCd": "48",
-        "lDongSignguCd": "310",
-        "lclsSystm1": "EV",
-        "lclsSystm2": "EV01",
-        "lclsSystm3": "EV010200",
-        "progresstype": "선택안함",
-        "festivaltype": ""
-      },
-      {
-        "addr1": "경상남도 거제시 장승로 138 (장승포동)",
-        "addr2": "",
-        "zipcode": "53322",
-        "cat1": "",
-        "cat2": "",
-        "cat3": "",
-        "contentid": "2614762",
-        "contenttypeid": "15",
-        "createdtime": "20190809184709",
-        "eventstartdate": "20260911",
-        "eventenddate": "20260912",
-        "firstimage": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image2_1.jpg",
-        "firstimage2": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image3_1.jpg",
-        "cpyrhtDivCd": "Type3",
-        "mapx": "128.7245993248",
-        "mapy": "34.8663308815",
-        "mlevel": "6",
-        "modifiedtime": "20260825103422",
-        "areacode": "",
-        "sigungucode": "",
-        "tel": "055-639-8193",
-        "title": "거제맥주축제",
         "lDongRegnCd": "48",
         "lDongSignguCd": "310",
         "lclsSystm1": "EV",
