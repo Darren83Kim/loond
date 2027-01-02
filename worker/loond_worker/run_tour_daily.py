@@ -19,6 +19,7 @@ not block publish.
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import time
@@ -148,6 +149,16 @@ def _normalize_result_code(code: str) -> str:
     if c.isdigit():
         return str(int(c))
     return c
+
+
+def _is_http_error_result(msg: str) -> bool:
+    """True for data.go.kr resultCode 04 (HTTP 에러/HTTP_ERROR).
+
+    A transient gateway hiccup (01/01 run): worth a backoff retry instead of
+    stopping the sweep. header_ok() messages are "code:resultMsg".
+    """
+    head = (msg or "").split(":", 1)[0].strip()
+    return _normalize_result_code(head) == "4"
 
 
 def _is_quota_message(msg: str) -> bool:
@@ -419,6 +430,7 @@ def fetch_json(
             or "timed out" in msg.lower()
             or "timeout" in msg.lower()
             or "urlerror" in msg.lower()
+            or _is_http_error_result(msg)
         )
         if not transient or attempt + 1 >= retries:
             break
@@ -1057,8 +1069,11 @@ def curate_discover(
     return kept
 
 def write_json(path: Any, doc: dict[str, Any]) -> None:
+    # tmp + os.replace: a cancelled/killed step must not leave half a file.
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp = path.with_name(f".{path.name}.tmp{os.getpid()}")
+    tmp.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
 
 def merge_and_publish(
     fest_by_region: dict[str, list[dict[str, Any]]],

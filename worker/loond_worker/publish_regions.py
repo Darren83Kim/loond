@@ -15,6 +15,7 @@ import argparse
 import gzip
 import hashlib
 import json
+import os
 import shutil
 import sys
 from collections import Counter
@@ -67,13 +68,15 @@ def _region_label(region_id: str, bundle: dict[str, Any] | None = None) -> str:
 
 
 def _write_bytes(path: Path, data: bytes) -> None:
+    # tmp + os.replace: a cancelled/killed step must not leave half a feed.
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_bytes(data)
+    tmp = path.with_name(f".{path.name}.tmp{os.getpid()}")
+    tmp.write_bytes(data)
+    os.replace(tmp, path)
 
 
 def _write_text(path: Path, text: str) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    _write_bytes(path, text.encode("utf-8"))
 
 
 def has_seoul_municipal_apply(opportunities: list[dict[str, Any]]) -> bool:
@@ -278,17 +281,15 @@ def sync_app_assets(
             ops,
             updated_at=str(bundle.get("updatedAt") or _now_iso()),
         )
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(
-            json.dumps(feed, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
+        _write_text(dest, json.dumps(feed, ensure_ascii=False, indent=2) + "\n")
         return dest
 
     if not region_src.is_file():
         raise FileNotFoundError(f"seed region source missing: {region_src}")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(region_src, dest)
+    tmp = dest.with_name(f".{dest.name}.tmp{os.getpid()}")
+    shutil.copy2(region_src, tmp)
+    os.replace(tmp, dest)
     return dest
 
 

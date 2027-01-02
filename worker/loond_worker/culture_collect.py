@@ -3,6 +3,13 @@
 Requires env CULTURE_API_SERVICE_KEY (data.go.kr Decoding key).
 Uses HTTP cultureinfo/period2 (legacy nopenapi paths are retired).
 sourceUrl: detail2 `url` when present, else portal view.do?menuNo=200010&seq=.
+
+Wall-clock budget (runs 12/20–01/02): when the portal stops answering, every
+request burns its connect timeout and the 60-minute job is cancelled before
+the commit step, losing the already-collected TourAPI data. The collector now
+stops itself at CULTURE_TIME_BUDGET_SECONDS, keeps the previously published
+culture rows for every city it could not refresh (per-city preserve, R11),
+and exits 0 with a partial/failed status written to data/raw/culture_status.json.
 """
 from __future__ import annotations
 
@@ -11,6 +18,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import unicodedata
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -18,6 +26,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, NamedTuple
 
+from . import config
 from . import region_codes as rc
 
 KST = timezone(timedelta(hours=9))
@@ -46,6 +55,75 @@ def _unescape(s: str | None) -> str:
     return html.unescape((s or "").strip())
 
 
+# ---------------------------------------------------------------------------
+# Wall-clock budget. The daily job has 60 minutes for *every* source and
+# TourAPI alone is often ~15–20m, so culture gets its own deadline instead of
+# riding the job timeout (which cancels the commit step too).
+# ---------------------------------------------------------------------------
+DEFAULT_TIME_BUDGET_SECONDS = 15 * 60
+# 20s/45s per request let one dead endpoint eat 30+ minutes across 34 cities.
+CONNECT_TIMEOUT_SECONDS = 10
+REQUEST_MAX_TIME_SECONDS = 30
+_CURL_ATTEMPTS = 2  # capped retry on transport failure; deadline bounds total
+
+_DEADLINE: float | None = None
+
+
+class DeadlineExceeded(RuntimeError):
+    """Raised when the culture wall-clock budget is spent."""
+
+
+def _monotonic() -> float:
+    return time.monotonic()
+
+
+def time_budget_seconds() -> float:
+    raw = os.environ.get("CULTURE_TIME_BUDGET_SECONDS", "").strip()
+    if raw:
+        try:
+            value = float(raw)
+            if value > 0:
+                return value
+        except ValueError:
+            pass
+        print(f"WARN: bad CULTURE_TIME_BUDGET_SECONDS={raw!r} — using default")
+    return float(DEFAULT_TIME_BUDGET_SECONDS)
+
+
+def start_deadline(seconds: float | None = None) -> None:
+    global _DEADLINE
+    _DEADLINE = _monotonic() + (time_budget_seconds() if seconds is None else seconds)
+
+
+def clear_deadline() -> None:
+    global _DEADLINE
+    _DEADLINE = None
+
+
+def remaining_budget() -> float | None:
+    if _DEADLINE is None:
+        return None
+    return _DEADLINE - _monotonic()
+
+
+def deadline_expired() -> bool:
+    remaining = remaining_budget()
+    return remaining is not None and remaining <= 0
+
+
+def _check_deadline(context: str) -> None:
+    if deadline_expired():
+        raise DeadlineExceeded(f"culture time budget spent before {context}")
+
+
+def _atomic_write_text(path: Path, text: str) -> None:
+    """tmp + os.replace in the same dir — a killed step never half-writes."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(f".{path.name}.tmp{os.getpid()}")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def _curl(path: str, params: dict[str, str]) -> bytes:
     key = _key()
     if not key:
@@ -54,21 +132,32 @@ def _curl(path: str, params: dict[str, str]) -> bytes:
         f"{k}={urllib.parse.quote(str(v), safe='')}" for k, v in params.items()
     ]
     url = f"{BASE}/{path}?{'&'.join(pairs)}"
-    r = subprocess.run(
-        [
-            "curl", "-sS", "--http1.1", "--connect-timeout", "20", "--max-time", "45",
-            "-A", "LoondWorker/1.0", "-w", "\n%{http_code}", url,
-        ],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if r.returncode != 0:
-        raise RuntimeError(r.stderr.strip() or "curl failed")
-    body, _, code = r.stdout.rpartition("\n")
-    if code != "200":
-        raise RuntimeError(f"http {code}: {body[:240]}")
-    return body.encode("utf-8")
+    last_err = "curl failed"
+    for _attempt in range(_CURL_ATTEMPTS):
+        _check_deadline(f"{path} request")
+        max_time = REQUEST_MAX_TIME_SECONDS
+        remaining = remaining_budget()
+        if remaining is not None:
+            max_time = max(5, min(max_time, int(remaining)))
+        r = subprocess.run(
+            [
+                "curl", "-sS", "--http1.1",
+                "--connect-timeout", str(CONNECT_TIMEOUT_SECONDS),
+                "--max-time", str(max_time),
+                "-A", "LoondWorker/1.0", "-w", "\n%{http_code}", url,
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if r.returncode != 0:
+            last_err = r.stderr.strip() or "curl failed"
+            continue
+        body, _, code = r.stdout.rpartition("\n")
+        if code != "200":
+            raise RuntimeError(f"http {code}: {body[:240]}")
+        return body.encode("utf-8")
+    raise RuntimeError(last_err)
 
 
 def _items(xml_bytes: bytes) -> tuple[int, list[dict[str, str]]]:
@@ -88,6 +177,8 @@ def _detail(seq: str) -> dict[str, str]:
     """Fetch cultureinfo/detail2 for outbound url / placeUrl / phone / price."""
     try:
         _, items = _items(_curl("detail2", {"seq": seq}))
+    except DeadlineExceeded:
+        raise
     except Exception as e:  # noqa: BLE001 — detail is best-effort per seq
         print(f"detail2 skip seq={seq}: {e}")
         return {}
@@ -186,6 +277,7 @@ def _build_enjoy_rows(
             except ValueError:
                 pass
         seq = it["seq"]
+        _check_deadline(f"detail2 seq={seq}")
         detail = _detail(seq)
         for k, v in detail.items():
             if v:
@@ -335,6 +427,7 @@ def collect_enjoy_for_region(
         try:
             page = 1
             while page <= _PERIOD2_MAX_PAGES:
+                _check_deadline(f"period2 region={rid} keyword={keyword}")
                 total, items = _items(
                     _curl(
                         "period2",
@@ -355,6 +448,8 @@ def collect_enjoy_for_region(
                 if page * 100 >= total or not items:
                     break
                 page += 1
+        except DeadlineExceeded:
+            raise
         except Exception as e:  # noqa: BLE001
             failed_calls += 1
             print(f"culture period2 soft-fail region={rid} keyword={keyword}: {e}")
@@ -366,6 +461,7 @@ def collect_enjoy_for_region(
         try:
             page = 1
             while page <= max_pages:
+                _check_deadline(f"area2 region={rid} sido={sido}")
                 params: dict[str, str] = {
                     "sido": sido,
                     "PageNo": str(page),
@@ -383,6 +479,8 @@ def collect_enjoy_for_region(
                 if page * 100 >= total or not area_items:
                     break
                 page += 1
+        except DeadlineExceeded:
+            raise
         except Exception as e:  # noqa: BLE001
             failed_calls += 1
             print(f"culture area2 soft-fail region={rid} sido={sido}: {e}")
@@ -418,14 +516,26 @@ def collect_enjoy_for_regions(
     days_ahead: int = 120,
     regions: list[dict[str, Any]] | None = None,
 ) -> list[CultureBatch]:
-    """Collect culture ENJOY per city; one city aborting does not stop the rest."""
+    """Collect culture ENJOY per city; one city aborting does not stop the rest.
+
+    A spent wall-clock budget turns every remaining city into a preserve batch
+    (list_ok False) instead of hanging until the Actions job timeout.
+    """
     batches: list[CultureBatch] = []
     for region in regions if regions is not None else rc.REGIONS:
+        rid = str(region["id"])
+        if deadline_expired():
+            print(f"culture deadline: skip region={rid} — previous rows preserved")
+            batches.append(CultureBatch(rid, [], False))
+            continue
         try:
             batches.append(collect_enjoy_for_region(region, days_ahead=days_ahead))
+        except DeadlineExceeded as e:
+            print(f"culture deadline region={rid}: {e} — previous rows preserved")
+            batches.append(CultureBatch(rid, [], False))
         except Exception as e:  # noqa: BLE001 — never abort whole run
-            print(f"culture region={region['id']} aborted soft: {e}")
-            batches.append(CultureBatch(str(region["id"]), [], False))
+            print(f"culture region={rid} aborted soft: {e}")
+            batches.append(CultureBatch(rid, [], False))
     return batches
 
 
@@ -513,7 +623,7 @@ def merge_into_published(
     ops.extend(kept)
     d["opportunities"] = ops
     d["updatedAt"] = datetime.now(KST).replace(microsecond=0).isoformat()
-    pub_path.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    _atomic_write_text(pub_path, json.dumps(d, ensure_ascii=False, indent=2) + "\n")
     return {
         "total": len(ops),
         "culture_enjoy": len(kept),
@@ -523,7 +633,20 @@ def merge_into_published(
     }
 
 
-def main(argv: list[str] | None = None) -> None:
+STATUS_FILENAME = "culture_status.json"
+
+
+def status_path() -> Path:
+    return config.RAW_DIR / STATUS_FILENAME
+
+
+def write_status(doc: dict[str, Any]) -> Path:
+    path = status_path()
+    _atomic_write_text(path, json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    return path
+
+
+def main(argv: list[str] | None = None) -> int:
     import argparse
 
     parser = argparse.ArgumentParser(description="Culture portal ENJOY collect (R11/R31)")
@@ -533,6 +656,12 @@ def main(argv: list[str] | None = None) -> None:
         help="Comma-separated region ids (default: all). Only those cities' culture rows are replaced.",
     )
     parser.add_argument("--days", type=int, default=120)
+    parser.add_argument(
+        "--budget-seconds",
+        type=float,
+        default=None,
+        help="Wall-clock budget (default: env CULTURE_TIME_BUDGET_SECONDS or 900).",
+    )
     args = parser.parse_args(argv)
     selected: list[dict[str, Any]] | None = None
     replace_ids: set[str] | None = None
@@ -543,30 +672,92 @@ def main(argv: list[str] | None = None) -> None:
             raise SystemExit(f"unknown region ids: {missing}")
         selected = [rc.REGION_BY_ID[rid] for rid in want]
         replace_ids = set(want)
-    batches = collect_enjoy_for_regions(days_ahead=args.days, regions=selected)
-    rows = [row for batch in batches for row in batch.rows]
-    preserve = {batch.region_id for batch in batches if not batch.list_ok}
-    if preserve:
-        print(f"culture preserve previous rows (list calls failed): {sorted(preserve)}")
-    print(f"collected {len(rows)} across {len(batches)} regions")
-    root = Path(__file__).resolve().parents[2]
-    pub = root / "data/published/opportunities.json"
-    stats = merge_into_published(
-        pub, rows, replace_region_ids=replace_ids, preserve_region_ids=preserve
-    )
-    print("data/published/opportunities.json", stats)
-    # Keep assets + per-region feeds in sync with published (remote load P1).
-    try:
-        from .publish_regions import sync_published_outputs
 
-        synced = sync_published_outputs(bundle_path=pub)
+    budget = args.budget_seconds if args.budget_seconds else time_budget_seconds()
+    started = _monotonic()
+    started_iso = datetime.now(KST).replace(microsecond=0).isoformat()
+    start_deadline(budget)
+    # Start marker: if the Actions step is killed mid-run, this is the status
+    # the workflow reads. The final status below overwrites it atomically.
+    write_status(
+        {
+            "source": "culture_portal",
+            "status": "aborted",
+            "startedAt": started_iso,
+            "budgetSeconds": budget,
+            "note": "collector started but did not write a final status (killed?)",
+        }
+    )
+    try:
+        batches = collect_enjoy_for_regions(days_ahead=args.days, regions=selected)
+
+        rows = [row for batch in batches for row in batch.rows]
+        preserve = {batch.region_id for batch in batches if not batch.list_ok}
+        refreshed = sorted(batch.region_id for batch in batches if batch.list_ok)
+        deadline_hit = deadline_expired()
+        elapsed = _monotonic() - started
+        print(f"culture sources refreshed ({len(refreshed)}): {refreshed}")
         print(
-            f"sync_published_outputs: asset={synced.get('app_asset')} "
-            f"regions={synced.get('region_ids')} manifest={synced.get('manifest')}"
+            f"culture sources preserved ({len(preserve)}): {sorted(preserve)}"
+            + (" — previous published rows kept" if preserve else "")
         )
-    except Exception as e:  # noqa: BLE001
-        print(f"sync_published_outputs warn: {e}")
+        print(
+            f"collected {len(rows)} across {len(batches)} regions "
+            f"elapsed={elapsed:.0f}s budget={budget:.0f}s deadline_hit={deadline_hit}"
+        )
+
+        status_doc: dict[str, Any] = {
+            "source": "culture_portal",
+            "startedAt": started_iso,
+            "budgetSeconds": budget,
+            "elapsedSeconds": round(elapsed, 1),
+            "deadlineHit": deadline_hit,
+            "refreshed": refreshed,
+            "preserved": sorted(preserve),
+            "collectedRows": len(rows),
+        }
+
+        if not refreshed:
+            # Nothing succeeded. Leave data/published/* completely untouched so
+            # previous culture rows survive byte-for-byte, and exit 0 so the
+            # remaining sources and the commit step still run (R11).
+            status_doc["status"] = "failed"
+            status_doc["published"] = False
+            write_status(status_doc)
+            print(
+                "CULTURE_STATUS=failed — no region refreshed; "
+                "published files untouched (previous culture rows kept)"
+            )
+            return 0
+
+        pub = config.PUBLISHED_JSON
+        stats = merge_into_published(
+            pub, rows, replace_region_ids=replace_ids, preserve_region_ids=preserve
+        )
+        print("data/published/opportunities.json", stats)
+        # Keep assets + per-region feeds in sync with published (remote load P1).
+        try:
+            from . import publish_regions
+
+            synced = publish_regions.sync_published_outputs(bundle_path=pub)
+            print(
+                f"sync_published_outputs: asset={synced.get('app_asset')} "
+                f"regions={synced.get('region_ids')} manifest={synced.get('manifest')}"
+            )
+        except Exception as e:  # noqa: BLE001
+            print(f"sync_published_outputs warn: {e}")
+
+        status_doc["status"] = "partial" if preserve else "ok"
+        status_doc["published"] = True
+        write_status(status_doc)
+        print(
+            f"CULTURE_STATUS={status_doc['status']} "
+            f"refreshed={len(refreshed)} preserved={len(preserve)}"
+        )
+        return 0
+    finally:
+        clear_deadline()
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

@@ -20,10 +20,11 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    # TourAPI alone is often ~15–20m. culture_collect curl --max-time 45
-    # then pushes the rest past 30m and the job is cancelled before commit
-    # (runs 41775736415, 42339511343, 43163575116, 43369733669, 44468496114).
-    # 60m covers a slow pass (~20m TourAPI + ~30m culture + the apply steps).
+    # TourAPI alone is often ~15–20m. culture_collect now stops itself at
+    # CULTURE_TIME_BUDGET_SECONDS (15m) with a 20m step backstop, so the whole
+    # job fits well under 60m even when the portal hangs (runs on 12/20, 12/21,
+    # 12/25, 12/29, 12/31, 01/02 / 53250617132 hit the 60m cancel before the
+    # commit step and lost the collected TourAPI data).
     timeout-minutes: 60
     defaults:
       run:
@@ -66,17 +67,50 @@ jobs:
 
       # After TourAPI (preserves culture_portal rows), refresh culture ENJOY.
       # Soft-skip when CULTURE_API_SERVICE_KEY is absent so TourAPI daily is not blocked.
+      # The collector stops itself at CULTURE_TIME_BUDGET_SECONDS (wall clock),
+      # keeps previous culture rows per city it could not refresh, and exits 0
+      # with an ok/partial/failed status in data/raw/culture_status.json.
+      # timeout-minutes is only a backstop; continue-on-error makes sure a
+      # backstop kill cannot cancel the job, so later sources and the commit
+      # step still run. All publish writes are atomic (tmp + rename), so a
+      # killed step cannot leave a half-written data/published file.
       - name: Run culture-portal collect
+        id: culture
+        timeout-minutes: 20
+        continue-on-error: true
         env:
           CULTURE_API_SERVICE_KEY: ${{ secrets.CULTURE_API_SERVICE_KEY }}
+          CULTURE_TIME_BUDGET_SECONDS: "900"
           PYTHONUNBUFFERED: "1"
         run: |
           set -euo pipefail
           if [ -z "${CULTURE_API_SERVICE_KEY:-}" ]; then
             echo "WARN: CULTURE_API_SERVICE_KEY secret missing — skipping culture collect."
+            echo "skipped=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           cd worker && python -m loond_worker.culture_collect
+
+      # data/raw/culture_status.json is committed daily, so a stale checkout
+      # copy exists: trust the step outcome over the file when the step did not
+      # finish (the collector writes an "aborted" start marker it overwrites on
+      # a clean exit).
+      - name: Read culture collect status
+        id: culture_status
+        if: always()
+        run: |
+          set -euo pipefail
+          status="missing"
+          if [ -f data/raw/culture_status.json ]; then
+            status="$(jq -r '.status // "missing"' data/raw/culture_status.json)"
+          fi
+          if [ "${{ steps.culture.outputs.skipped }}" = "true" ]; then
+            status="skipped"
+          elif [ "${{ steps.culture.outcome }}" != "success" ]; then
+            status="aborted"
+          fi
+          echo "culture status=$status (step outcome=${{ steps.culture.outcome }})"
+          echo "status=$status" >> "$GITHUB_OUTPUT"
 
       # National experience APPLY (TourAPI keyword).
       # R26: on quota/fetch failure the script keeps previous apply rows and
@@ -141,6 +175,8 @@ jobs:
           set -euo pipefail
           git config user.name "loond-bot"
           git config user.email "loond-bot@users.noreply.github.com"
+          # Atomic-write temp leftovers from a killed step must not be committed.
+          find data app/assets/data -name '.*.tmp*' -type f -delete || true
           git add data/published/opportunities.json data/published/manifest.json data/published/regions app/assets/data/opportunities.json data/raw || true
           published=false
           if git diff --staged --quiet; then
@@ -175,6 +211,28 @@ jobs:
         run: |
           set -euo pipefail
           gh workflow run pages.yml --ref main
+
+      # A preserved culture feed is non-fatal by design: previous rows stayed
+      # per city and the other sources were committed/deployed normally. Still
+      # tell ops with an issue (does not fail the job, so deploy above ran).
+      - name: Open issue when culture rows were preserved
+        if: success() && steps.culture_status.outputs.status != 'ok' && steps.culture_status.outputs.status != 'skipped'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          DAY="$(date -u +%Y-%m-%d)"
+          STATUS="${{ steps.culture_status.outputs.status }}"
+          BODY="Workflow **daily-loond-worker**: culture-portal collect did not fully refresh (status: \`${STATUS}\`).
+
+          - Run: ${RUN_URL}
+          - 이전에 게시된 culture_portal 행은 도시별로 그대로 보존되었습니다 (부분 성공 시 갱신된 도시만 교체).
+          - TourAPI 등 성공한 소스는 정상적으로 커밋·배포되었습니다.
+          - 로그의 'culture sources refreshed/preserved' 줄과 data/raw/culture_status.json 을 확인하세요.
+
+          _Auto-opened by Actions (culture preserve watch). Close after triage._"
+          gh issue create --title "[daily-worker] culture preserved — ${DAY}" --body "${BODY}" || echo "WARN: issue create failed (non-fatal)"
 
       # R16: MVP failure notify — open a GitHub Issue (GITHUB_TOKEN only)
       - name: Open issue on failure

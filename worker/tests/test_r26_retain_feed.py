@@ -229,6 +229,83 @@ class R26FetchTests(unittest.TestCase):
         self.assertEqual(tour.fetch_problems()[0].kind, "budget")
 
 
+class ResultCode04Tests(unittest.TestCase):
+    """data.go.kr resultCode 04 (HTTP 에러) is transient: retry with backoff."""
+
+    def setUp(self) -> None:
+        self._sleep = tour.time.sleep
+        tour.time.sleep = lambda *_a, **_k: None
+        self._fetch = tour._fetch_json_once
+        tour.reset_collect_state()
+
+    def tearDown(self) -> None:
+        tour.time.sleep = self._sleep
+        tour._fetch_json_once = self._fetch
+        tour.reset_collect_state()
+
+    def test_result_code_04_retries_then_succeeds(self) -> None:
+        calls = {"n": 0}
+
+        def fake(_url: str) -> dict:
+            calls["n"] += 1
+            if calls["n"] < 3:
+                return {
+                    "response": {
+                        "header": {"resultCode": "04", "resultMsg": "HTTP 에러"}
+                    }
+                }
+            return _ok_page()
+
+        tour._fetch_json_once = fake
+        payload = tour.fetch_json(
+            "http://example.invalid/list", endpoint="searchFestival2", retries=3
+        )
+        ok, _ = tour.header_ok(payload)
+        self.assertTrue(ok)
+        self.assertEqual(calls["n"], 3)
+        self.assertFalse(tour.has_blocking_fetch_failure())
+
+    def test_result_code_04_gateway_shape_retries(self) -> None:
+        calls = {"n": 0}
+
+        def fake(_url: str) -> dict:
+            calls["n"] += 1
+            if calls["n"] == 1:
+                return {
+                    "OpenAPI_ServiceResponse": {
+                        "cmmMsgHeader": {
+                            "returnReasonCode": "04",
+                            "returnAuthMsg": "HTTP_ERROR",
+                        }
+                    }
+                }
+            return _ok_page()
+
+        tour._fetch_json_once = fake
+        payload = tour.fetch_json(
+            "http://example.invalid/list", endpoint="areaBasedList2", retries=3
+        )
+        ok, _ = tour.header_ok(payload)
+        self.assertTrue(ok)
+        self.assertEqual(calls["n"], 2)
+        self.assertFalse(tour.has_blocking_fetch_failure())
+
+    def test_result_code_04_exhausted_keeps_previous_feed(self) -> None:
+        tour._fetch_json_once = lambda _url: {
+            "response": {"header": {"resultCode": "04", "resultMsg": "HTTP 에러"}}
+        }
+        tour.fetch_json(
+            "http://example.invalid/list", endpoint="searchFestival2", retries=2
+        )
+        # Still blocking after retries: R26 retain path keeps the previous feed.
+        self.assertTrue(tour.has_blocking_fetch_failure())
+        self.assertEqual(tour.fetch_problems()[0].kind, "api")
+        reason = tour.should_keep_previous_tour_feed(
+            tour.fetch_problems(), enjoy_assigned=10, discover_assigned=10
+        )
+        self.assertIsNotNone(reason)
+
+
 class R26PublishTests(unittest.TestCase):
     def setUp(self) -> None:
         self._sleep = tour.time.sleep
